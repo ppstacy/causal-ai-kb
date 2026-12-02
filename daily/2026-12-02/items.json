@@ -1,0 +1,144 @@
+[
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: Vasilis Syrgkanis causal",
+    "id": "s2:0cdcb15ce42b99810c4b56620b5a4830f6e3554e",
+    "title": "CausalForge: A Formally Grounded, Self-Improving Agentic Framework for Automated Research in Causal Inference",
+    "url": "https://www.semanticscholar.org/paper/0cdcb15ce42b99810c4b56620b5a4830f6e3554e",
+    "summary": "",
+    "authors": [
+      "Ji-Yuan Tan",
+      "Vasilis Syrgkanis"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "arXiv.org",
+      "query": "Vasilis Syrgkanis causal"
+    },
+    "score": 94,
+    "topic": "causal-inference",
+    "why_relevant": "tracked author (Vasilis Syrgkanis); 1 keyword hits; +10 source-type",
+    "llm_summary": "CausalForge: A Formally Grounded, Self-Improving Agentic Framework for Automated Research in Causal Inference"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: Vasilis Syrgkanis causal",
+    "id": "s2:edc2ca77e1f67cb3a71dbb7288992e0865269fca",
+    "title": "Learning Linear Causal Representations from General Environments: Identifiability and Intrinsic Ambiguity",
+    "url": "https://www.semanticscholar.org/paper/edc2ca77e1f67cb3a71dbb7288992e0865269fca",
+    "summary": "We study causal representation learning, the task of recovering high-level latent variables and their causal relationships in the form of a causal graph from low-level observed data (such as text and images), assuming access to observations generated from multiple environments. Prior results on the identifiability of causal representations typically assume access to single-node interventions which is rather unrealistic in practice, since the latent variables are unknown in the first place. In this work, we consider the task of learning causal representation learning with data collected from general environments . We show that even when the causal model and the mixing function are both linear, there exists a surrounded-node ambiguity (SNA) [46] which is basically unavoidable in our setting. On the other hand, in the same linear case, we show that identification up to SNA is possible under mild conditions, and propose an algorithm, LiNGCReL which provably achieves such identifiability guarantee. We conduct extensive experiments on synthetic data and demonstrate the effectiveness of LiNGCReL in the finite-sample regime.",
+    "authors": [
+      "Jikai Jin",
+      "Vasilis Syrgkanis"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "Neural Information Processing Systems",
+      "query": "Vasilis Syrgkanis causal"
+    },
+    "score": 90,
+    "topic": "other",
+    "why_relevant": "tracked author (Vasilis Syrgkanis); +10 source-type",
+    "llm_summary": "We study causal representation learning, the task of recovering high-level latent variables and their causal relationships in the form of a causal graph from low-level observed data (such as text and images), assuming access to observations generated from multiple environments. Prior results on the identifiability of causal representations typically assume access to single-node interventions\u2026"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: Vasilis Syrgkanis causal",
+    "id": "s2:4f6177c134653299974c315ab623fe1c1545c2f9",
+    "title": "Orthogonal Causal Calibration (Extended Abstract)",
+    "url": "https://www.semanticscholar.org/paper/4f6177c134653299974c315ab623fe1c1545c2f9",
+    "summary": "",
+    "authors": [
+      "Justin Whitehouse",
+      "Christopher Jung",
+      "Vasilis Syrgkanis",
+      "B. Wilder",
+      "Zhiwei Steven Wu"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "Annual Conference Computational Learning Theory",
+      "query": "Vasilis Syrgkanis causal"
+    },
+    "score": 90,
+    "topic": "other",
+    "why_relevant": "tracked author (Vasilis Syrgkanis); +10 source-type",
+    "llm_summary": "Orthogonal Causal Calibration (Extended Abstract)"
+  },
+  {
+    "source": "github_release",
+    "source_name": "py-why/EconML releases",
+    "id": "ghrel:py-why/EconML:v0.17.1",
+    "title": "py-why/EconML v0.17.1",
+    "url": "https://github.com/py-why/EconML/releases/tag/v0.17.1",
+    "summary": "This bugfix release improves the reliability of standard errors and confidence intervals in several estimators, and includes smaller fixes to model selection, summary output, and documentation.\r\n\r\n## What's Changed\r\n\r\n* **More accurate inference.** Correct standard errors and confidence intervals for CausalForestDML's doubly robust ATE and ATT estimates with multiple outcomes, DRLearner estimates using supplied outcome variances, DynamicDML estimates involving multiple periods, and OrthoForest marginal effects with a treatment featurizer. By @kbattocchi in [#1067](https://github.com/py-why/EconML/pull/1067), [#1069](https://github.com/py-why/EconML/pull/1069), and [#1077](https://github.com/py-why/EconML/pull/1077).\r\n* **More consistent model selection for multiple outcomes.** Correct score normalization so that shifting the mean of one outcome does not artificially improve a model's score. By @kbattocchi in [#1069](https://github.com/py-why/EconML/pull/1069).\r\n* **More robust population summaries.** An invalid outcome/treatment column no longer prevents confidence intervals from being computed for the remaining columns. Summaries also render correctly with statsmodels 0.15 when standard errors are unavailable or LaTeX tables have different widths. By @kbattocchi in [#1069](https://github.com/py-why/EconML/pull/1069) and [#1079](https://github.com/py-why/EconML/pull/1079).\r\n* **Avoid a Cython build regression.** Exclude Cython 3.3.0, which crashes during compilation, while al",
+    "authors": [],
+    "published": "2026-11-18T21:52:00",
+    "extras": {
+      "repo": "py-why/EconML",
+      "tag": "v0.17.1",
+      "prerelease": false
+    },
+    "score": 63,
+    "topic": "uplift",
+    "why_relevant": "2 keyword hits; +25 source-type",
+    "llm_summary": "This bugfix release improves the reliability of standard errors and confidence intervals in several estimators, and includes smaller fixes to model selection, summary output, and documentation.\r\n\r\n## What's Changed\r\n\r\n* **More accurate inference.** Correct standard errors and confidence intervals for CausalForestDML's doubly robust ATE and ATT estimates with multiple outcomes, DRLearner estimates\u2026"
+  },
+  {
+    "source": "github_release",
+    "source_name": "microsoft/responsible-ai-toolbox releases",
+    "id": "ghrel:microsoft/responsible-ai-toolbox:v0.37.0",
+    "title": "microsoft/responsible-ai-toolbox v0.37.0 \u2014 release raiwidgets and responsibleai v0.37.0",
+    "url": "https://github.com/microsoft/responsible-ai-toolbox/releases/tag/v0.37.0",
+    "summary": "## v0.37.0\r\n\r\n- educational materials\r\n  - Add encrypted fairness-metrics example using fairlearn-fhe by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2623\r\n  - Add README for encrypted fairness-metrics notebook by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2624\r\n  - Correct co-occurrences typo in data balance README by @avalyset in https://github.com/microsoft/responsible-ai-toolbox/pull/2631\r\n  - Correct erroranalysis Python support documentation by @imatiach-msft in https://github.com/microsoft/responsible-ai-toolbox/pull/2667\r\n- new features\r\n  - Add NumPy 1.x/2.x and Pandas 2 support to erroranalysis by @imatiach-msft in https://github.com/microsoft/responsible-ai-toolbox/pull/2665\r\n- breaking changes\r\n\r\n  - Require Python 3.9 or later for responsibleai 0.37.0 and raiwidgets\r\n    0.37.0; Python 3.7 and 3.8 are no longer supported. The independently\r\n    released erroranalysis, raiutils, and rai-test-utils packages also require\r\n    Python 3.9 or later.\r\n  - Require Fairlearn `>=0.8.0,<0.9` for raiwidgets Pandas 2 reductions\r\n    compatibility; raiwidgets 0.36.0 required `fairlearn==0.7.0`.\r\n  - Support NumPy 2 while retaining broad runtime ranges for coherent older\r\n    environments. Key direct runtime constraints are below; exact tested\r\n    combinations belong in CI and image constraints, not universal package\r\n    pins. Other requirements and platform markers remain in package metadata.\r\n\r\n    | Dependency          | ",
+    "authors": [],
+    "published": "2026-11-19T22:27:52",
+    "extras": {
+      "repo": "microsoft/responsible-ai-toolbox",
+      "tag": "v0.37.0",
+      "prerelease": false
+    },
+    "score": 55,
+    "topic": "other",
+    "why_relevant": "+25 source-type",
+    "llm_summary": "## v0.37.0\r\n\r\n- educational materials\r\n  - Add encrypted fairness-metrics example using fairlearn-fhe by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2623\r\n  - Add README for encrypted fairness-metrics notebook by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2624\r\n  - Correct co-occurrences typo in data balance README by @avalyset in\u2026"
+  },
+  {
+    "source": "github",
+    "source_name": "GitHub topic:causal-inference",
+    "id": "github:anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+    "title": "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark \u2014 Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
+    "url": "https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+    "summary": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
+    "authors": [],
+    "published": "2026-12-01T10:53:23Z",
+    "extras": {
+      "stars": 24,
+      "language": "Python",
+      "topic": "causal-inference"
+    },
+    "score": 50,
+    "topic": "causal-inference",
+    "why_relevant": "5 keyword hits",
+    "llm_summary": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared."
+  },
+  {
+    "source": "github",
+    "source_name": "GitHub topic:causal-inference",
+    "id": "github:vzhyvov/data-science-case-studies",
+    "title": "vzhyvov/data-science-case-studies \u2014 Data science, machine learning and A/B testing case studies from company engineering blogs and talks, by topic. Recommenders, search, causal inference, fraud, LLMs.",
+    "url": "https://github.com/vzhyvov/data-science-case-studies",
+    "summary": "Data science, machine learning and A/B testing case studies from company engineering blogs and talks, by topic. Recommenders, search, causal inference, fraud, LLMs.",
+    "authors": [],
+    "published": "2026-11-27T17:25:34Z",
+    "extras": {
+      "stars": 3,
+      "language": null,
+      "topic": "causal-inference"
+    },
+    "score": 42,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits",
+    "llm_summary": "Data science, machine learning and A/B testing case studies from company engineering blogs and talks, by topic. Recommenders, search, causal inference, fraud, LLMs."
+  }
+]
