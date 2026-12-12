@@ -1,0 +1,157 @@
+[
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal inference machine learning",
+    "id": "s2:555d318e3ffd7f053bd42e18ab7e92884d348fae",
+    "title": "Advanced Predictive Architectures: Integrating Causal Inference, Machine Learning, and Business Intelligence for Sustainable Financial Decision-Making",
+    "url": "https://www.semanticscholar.org/paper/555d318e3ffd7f053bd42e18ab7e92884d348fae",
+    "summary": "The rapid convergence of Business Intelligence (BI) and advanced machine learning techniques has fundamentally redefined the landscape of financial decision-making. As institutions grapple with volatile markets and complex consumer behaviors, the necessity for robust, data-driven decision engines has never been greater. This research provides an exhaustive theoretical and empirical examination of the integration of causal inference, propensity score methods, and uplift modeling within financial ecosystems. We address the critical transition from passive, correlational churn prediction to proactive, causal-based retention strategies, highlighting how traditional predictive models often fail to capture the underlying treatment effects necessary for optimal resource allocation. By synthesizing literature from diverse domains-ranging from information systems and data mining to econometrics-this article delineates a framework for prescriptive analytics. We examine the role of optimized neural networks and ensemble learning algorithms in maintaining financial reporting quality, detecting enterprise risks, and enhancing personalized customer engagement. Furthermore, we discuss the ethical and operational challenges of implementing these technologies, particularly regarding model interpretability and the propensity for algorithmic bias. The findings suggest that by moving toward a causal machine learning paradigm, financial institutions can move beyond simple risk identification towa",
+    "authors": [
+      "Yuta Tanaka"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "International multidisciplinary journal for research & development",
+      "query": "causal inference machine learning"
+    },
+    "score": 56,
+    "topic": "causal-inference",
+    "why_relevant": "4 keyword hits; +10 source-type",
+    "llm_summary": "The rapid convergence of Business Intelligence (BI) and advanced machine learning techniques has fundamentally redefined the landscape of financial decision-making. As institutions grapple with volatile markets and complex consumer behaviors, the necessity for robust, data-driven decision engines has never been greater. This research provides an exhaustive theoretical and empirical examination of\u2026"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal inference machine learning",
+    "id": "s2:e36897305b85b338348bd3d99aca3cfc64e6e0f8",
+    "title": "Data Elements Marketization and Corporate Investment Efficiency: Causal Inference via Double Machine Learning",
+    "url": "https://www.semanticscholar.org/paper/e36897305b85b338348bd3d99aca3cfc64e6e0f8",
+    "summary": "",
+    "authors": [
+      "Yeteng Ma",
+      "Zhuo Li",
+      "Li He"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "Syst.",
+      "query": "causal inference machine learning"
+    },
+    "score": 48,
+    "topic": "causal-inference",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Data Elements Marketization and Corporate Investment Efficiency: Causal Inference via Double Machine Learning"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: uplift modeling",
+    "id": "s2:e4d1a380b7e37cde9edb25d9ff4245ab73a95863",
+    "title": "Data-Driven Uplift Modeling",
+    "url": "https://www.semanticscholar.org/paper/e4d1a380b7e37cde9edb25d9ff4245ab73a95863",
+    "summary": "Uplift modeling studies the impact of different treatments on an outcome and has several applications, such as targeted marketing and medical therapy assessment. Usually, such studies are retrospective in nature rather than controlled experiments; hence, pre-existing bias in the observed data can distort the true effect of treatment. Previous studies on uplift modeling has largely overlooked this bias, focusing instead on model-based solutions for specific applications. In this paper, we introduce a new data-driven framework for uplift modeling based on matching. We represent individuals in treatment and control groups using weighted bipartite graphs, and bipartite graph matching is then employed to retain similar individuals, thereby reducing bias. Subsequently, appropriate datasets are generated from the matched pairs for learning predictive models for individuals. Our proposed model-independent framework facilitates robust inferences, making it adaptable to a wide range of applications and settings. In particular, we demonstrate how uplift modeling can be applied to discrimination discovery and prevention in discrimination-aware data mining. We evaluate our framework on three datasets representing three different applications. The results reveal that our framework produces better prediction performances in comparison to others and is easy to apply in practice.",
+    "authors": [
+      "Anam Zahid",
+      "F. Kamiran",
+      "S. Abbas",
+      "Bilal Qureshi",
+      "Asim Karim"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "IEEE Access",
+      "query": "uplift modeling"
+    },
+    "score": 48,
+    "topic": "uplift",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Uplift modeling studies the impact of different treatments on an outcome and has several applications, such as targeted marketing and medical therapy assessment. Usually, such studies are retrospective in nature rather than controlled experiments; hence, pre-existing bias in the observed data can distort the true effect of treatment. Previous studies on uplift modeling has largely overlooked this\u2026"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal inference machine learning",
+    "id": "s2:3ca87f322f5d07f0f061e2f438f8c54b94bfdda9",
+    "title": "Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model",
+    "url": "https://www.semanticscholar.org/paper/3ca87f322f5d07f0f061e2f438f8c54b94bfdda9",
+    "summary": "",
+    "authors": [
+      "Meng-Jiao Liu",
+      "Hui-Ming Cao",
+      "Jing-Fang Yan",
+      "Ming-Liang Ma",
+      "Yi-Hong Jiao",
+      "Xiao-Fan Wang",
+      "Yao-Pu Zhang",
+      "Ping-Jie Fu",
+      "Hua-Qiao Xing",
+      "Chang-Qian Wu",
+      "Fei Meng"
+    ],
+    "published": "2027-01-01T00:00:00",
+    "extras": {
+      "venue": "Atmospheric Environment",
+      "query": "causal inference machine learning"
+    },
+    "score": 44,
+    "topic": "causal-inference",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: double machine learning",
+    "id": "s2:4e123f6bc48d99d846417fdf4b36526e6248c38b",
+    "title": "Strengthening the resilience of urban energy systems amid renewable energy transition: A new method based on double machine learning",
+    "url": "https://www.semanticscholar.org/paper/4e123f6bc48d99d846417fdf4b36526e6248c38b",
+    "summary": "",
+    "authors": [
+      "Shu Mo",
+      "Xing-Hua Liu"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "Energy Policy",
+      "query": "double machine learning"
+    },
+    "score": 44,
+    "topic": "causal-inference",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Strengthening the resilience of urban energy systems amid renewable energy transition: A new method based on double machine learning"
+  },
+  {
+    "source": "github",
+    "source_name": "GitHub topic:causal-inference",
+    "id": "github:himanshu5trpth/butterfly-effect",
+    "title": "himanshu5trpth/butterfly-effect \u2014 One small change. A whole lot of consequences. Neurosymbolic dependency impact, SCC condensation, and causal sensitivity analysis.",
+    "url": "https://github.com/himanshu5trpth/butterfly-effect",
+    "summary": "One small change. A whole lot of consequences. Neurosymbolic dependency impact, SCC condensation, and causal sensitivity analysis.",
+    "authors": [],
+    "published": "2026-12-12T00:14:50Z",
+    "extras": {
+      "stars": 5,
+      "language": "Python",
+      "topic": "causal-inference"
+    },
+    "score": 34,
+    "topic": "causal-inference",
+    "why_relevant": "1 keyword hits",
+    "llm_summary": "One small change. A whole lot of consequences. Neurosymbolic dependency impact, SCC condensation, and causal sensitivity analysis."
+  },
+  {
+    "source": "github",
+    "source_name": "GitHub topic:causal-inference",
+    "id": "github:himanshu5trpth/science-fiction",
+    "title": "himanshu5trpth/science-fiction \u2014 Turn a strange connection into a testable hypothesis.",
+    "url": "https://github.com/himanshu5trpth/science-fiction",
+    "summary": "Turn a strange connection into a testable hypothesis.",
+    "authors": [],
+    "published": "2026-12-12T00:30:27Z",
+    "extras": {
+      "stars": 5,
+      "language": "Python",
+      "topic": "causal-inference"
+    },
+    "score": 30,
+    "topic": "other",
+    "why_relevant": "matches keyword filter",
+    "llm_summary": "Turn a strange connection into a testable hypothesis."
+  }
+]
