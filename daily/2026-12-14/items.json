@@ -1,0 +1,17 @@
+[
+  {
+    "source": "rss",
+    "source_name": "BAIR Blog (UC Berkeley AI Research)",
+    "id": "rss:https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+    "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+    "summary": "Figure 1. A neuron-level scaling law.  We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): \u201cuniversal\u201d MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a  Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition.  Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hover or click on the blue dots to visualize some of them.  \n   \n \n\n  0  Overview \n\n In this post, I discuss our NeurIPS 2026 paper,   Neuron Populations Exhibit Divergent Selectivity with Scale  , sharing the motivation, thought process, and lore behind the work. We study  Rosetta Neurons  ( Dravid*, Gandelsman* et al., 2023 ): \u201cuniversal\u201d MLP neurons that exhibit similar activation patterns across independently trained models. We characterize how their number grows with model size, develop a theory explaining these trends, and investigate what they encode, connecting universality and speciali",
+    "authors": [],
+    "published": "2026-12-14T00:00:00",
+    "extras": {},
+    "score": 53,
+    "topic": "other",
+    "why_relevant": "trusted source; +15 source-type",
+    "llm_summary": "Figure 1. A neuron-level scaling law.  We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): \u201cuniversal\u201d MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow\u2026"
+  }
+]
