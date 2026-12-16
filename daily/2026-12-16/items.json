@@ -1,0 +1,1010 @@
+[
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal language models",
+    "id": "s2:3a74772a6011675ce2bdc87100fffcf4d18f5907",
+    "title": "Large Language Models and Causal Inference in Collaboration: A Comprehensive Survey",
+    "url": "https://www.semanticscholar.org/paper/3a74772a6011675ce2bdc87100fffcf4d18f5907",
+    "summary": "Causal inference has shown potential in enhancing the predictive accuracy, fairness, robustness, and explainability of Natural Language Processing (NLP) models by capturing causal relationships among variables. The emergence of generative Large Language Models (LLMs) has signi\ufb01cantly impacted various NLP domains, particularly through their advanced reasoning capabilities. This survey focuses on evaluating and improving LLMs from a causal view in the following areas: understanding and improving the LLMs\u2019 reasoning capacity, addressing fairness and safety issues in LLMs, complementing LLMs with explanations, and handling multimodality. Meanwhile, LLMs\u2019 strong reasoning capacities can in turn contribute to the \ufb01eld of causal inference by aiding causal relationship discovery and causal e\ufb00ect estimations. This review explores the interplay between causal inference frameworks and LLMs from both perspectives, emphasizing their collective potential to further the development of more advanced and equitable arti\ufb01cial intelligence systems.",
+    "authors": [
+      "Xiao-Yu Liu",
+      "Paiheng Xu",
+      "Jun-Da Wu",
+      "Jiaxin Yuan",
+      "Yi-Fan Yang",
+      "Yu-Hang Zhou",
+      "Fuxiao Liu",
+      "Tian-Rui Guan",
+      "Hao-Liang Wang",
+      "Tong Yu",
+      "Julian J. McAuley",
+      "Wei Ai",
+      "Furong Huang"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "query": "causal language models"
+    },
+    "score": 56,
+    "topic": "causal-lm",
+    "why_relevant": "4 keyword hits; +10 source-type",
+    "llm_summary": "Causal inference has shown potential in enhancing the predictive accuracy, fairness, robustness, and explainability of Natural Language Processing (NLP) models by capturing causal relationships among variables. The emergence of generative Large Language Models (LLMs) has signi\ufb01cantly impacted various NLP domains, particularly through their advanced reasoning capabilities. This survey focuses on\u2026"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal language models",
+    "id": "s2:2efeab0a6209177211e8c688cc6be625e1dba3bc",
+    "title": "CausalBench: A Comprehensive Benchmark for Evaluating Causal Reasoning Capabilities of Large Language Models",
+    "url": "https://www.semanticscholar.org/paper/2efeab0a6209177211e8c688cc6be625e1dba3bc",
+    "summary": "Causal reasoning, a core aspect of human cognition, is essential for advancing large language models (LLMs) towards artificial general intelligence (AGI) and reducing their propensity for generating hallucinations. However, existing datasets for evaluating causal reasoning in LLMs are limited by narrow domain coverage and a focus on cause-to-effect reasoning through textual problems, which does not comprehensively assess whether LLMs truly grasp causal relationships or merely guess correct answers. To address these shortcomings, we introduce a novel benchmark that spans textual, mathematical, and coding problem domains. Each problem is crafted to probe causal understanding from four perspectives: cause-to-effect, effect-to-cause, cause-to-effect with intervention, and effect-to-cause with intervention. This multi-dimensional evaluation method ensures that LLMs must exhibit a genuine understanding of causal structures by correctly answering questions across all four dimensions, mitigating the possibility of correct responses by chance. Furthermore, our benchmark explores the relationship between an LLM\u2019s causal reasoning performance and its tendency to produce hallucinations. We present evaluations of state-of-the-art LLMs using our benchmark, providing valuable insights into their current causal reasoning capabilities across diverse domains. The dataset is publicly available for download at https://huggingface.co/datasets/CCLV/CausalBench",
+    "authors": [
+      "Ze-Yu Wang"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "Workshop on Chinese Language Processing",
+      "query": "causal language models"
+    },
+    "score": 56,
+    "topic": "causal-lm",
+    "why_relevant": "4 keyword hits; +10 source-type",
+    "llm_summary": "Causal reasoning, a core aspect of human cognition, is essential for advancing large language models (LLMs) towards artificial general intelligence (AGI) and reducing their propensity for generating hallucinations. However, existing datasets for evaluating causal reasoning in LLMs are limited by narrow domain coverage and a focus on cause-to-effect reasoning through textual problems, which does\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.24733v1",
+    "title": "Estimation and Inference for Extremal Quantile Treatment Effects under General Tail Conditions",
+    "url": "http://arxiv.org/abs/2612.24733v1",
+    "summary": "Existing estimation methods for extremal quantile treatment effects (QTE) typically focus on heavy-tailed potential outcomes. In this paper, we develop a unified framework to estimate extremal QTE that accommodates heavy-tailed, light-tailed and short-tailed potential outcomes, so as to broaden the range of practical applications. We first construct the estimators of the real-valued extreme value indices (EVI) of the potential outcomes by combining the inverse probability weighting technique with moment-based estimation. We then obtain estimators of the extremal QTE using an extrapolation technique in extreme value theory (EVT). When both the potential outcomes are short-tailed, we apply the same methodology to obtain an estimator of the right endpoint treatment effect (EndTE). We establish the asymptotic normality of all the proposed estimators under regular conditions and construct feasible variance estimators. The finite-sample performance of the proposed estimators is illustrated in numerical simulations and we study the practical utility in a real data application.",
+    "authors": [
+      "Zi Miao",
+      "Liujun Chen",
+      "Linbo Wang",
+      "Deyuan Li"
+    ],
+    "published": "2026-12-15T15:55:29",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "stat.ME"
+    },
+    "score": 52,
+    "topic": "causal-inference",
+    "why_relevant": "1 keyword hits; trusted source; +10 source-type",
+    "llm_summary": "Existing estimation methods for extremal quantile treatment effects (QTE) typically focus on heavy-tailed potential outcomes. In this paper, we develop a unified framework to estimate extremal QTE that accommodates heavy-tailed, light-tailed and short-tailed potential outcomes, so as to broaden the range of practical applications. We first construct the estimators of the real-valued extreme value\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25078v1",
+    "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+    "url": "http://arxiv.org/abs/2612.25078v1",
+    "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX benchmark. We then test the methods blind on five batches of our own measurements on eleven GPUs, released as ServeRoofline-Bench. Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4%, against 68.5% for the bound. On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten. Most InferenceX runs serve large models on four or eight GPUs and stay far below the bound, while most of ours use one or two GPUs and come close to it. Adding 530 of our runs to the InferenceX training data reduces the correction's median error from 63.0% to 11.5% on three GPUs absent from all training data, with models that are in our training runs. Scored on held-out InferenceX runs, the same addition significantly lowers the error at three of the six hold-out levels and raises it by 2.7 points at one. With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs, and 21.7 to 23.3% on AMD MI350X. On our NVIDIA runs, a correction trained on similar runs has a lower median error than the bound alone in every blind test where it was scored. We also release ServeRoofline, a tool that estimates TPOT before a deployment is measured, with or without one run on the target GPU.",
+    "authors": [
+      "Yasmin Moslem",
+      "John D. Kelleher"
+    ],
+    "published": "2026-12-15T18:38:29",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.PF"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT)\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24695v1",
+    "title": "NL2KS: Generating Kripke Structures from Natural Language",
+    "url": "http://arxiv.org/abs/2612.24695v1",
+    "summary": "Model checking can verify a system only against a formal model of it, and besides state explosion a second obstacle comes earlier: writing that model from an informal description is still a manual, error-prone step. We study whether large language models (LLMs) can take over this step, and how to measure it exactly: a model checker cannot tell whether a model is the one a text describes, but bisimulation with a reference model can. We introduce NL2KS, a benchmark of 3{000 explicit descriptions paired with Kripke structures from five domains, with 2 to 28 states and six difficulty levels, correct by construction and automatically checked against the text. LLMs answer in a canonical text that a deterministic parser turns into a Kripke structure, compared with the ground truth by bisimulation up to the renaming of propositions, with no human or LLM judge. On two domains unseen in training and with few-shot prompts, a 9B model fine-tuned with QLoRA reaches 92.4% bisimilar answers, against 57.0% before fine-tuning and 79.6\\% for Gemini~3.5 Flash-Lite: it is significantly better than Gemini, not significantly different from a 31B model in most fine-tuning runs, and below the strongest model we evaluate, a 27B. The remaining errors concentrate on structures larger than any training example and on the most indirect descriptions.",
+    "authors": [
+      "Andrea Capone",
+      "Angelo Ciaramella",
+      "Francesco Noviello",
+      "Vadim Malvone",
+      "Aniello Murano"
+    ],
+    "published": "2026-12-15T15:37:12",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.AI"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Model checking can verify a system only against a formal model of it, and besides state explosion a second obstacle comes earlier: writing that model from an informal description is still a manual, error-prone step. We study whether large language models (LLMs) can take over this step, and how to measure it exactly: a model checker cannot tell whether a model is the one a text describes, but\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.25052v1",
+    "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+    "url": "http://arxiv.org/abs/2612.25052v1",
+    "summary": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across male- and female-coded personas, we compare: (i) psychometric responses (AMAS and MSEAQ); (ii) free associations captured via behavioural forma mentis networks; (iii) math-solving accuracy and confidence. A pooled regression compares the gender difference with the difference associated with explicit dislike of mathematics. Findings - Gender differences were limited across psychometric instruments: 6 of 28 model-scale comparisons were nominally significant. Female-coded personas expressed slightly more negative valence towards mathematics than male-coded personas (33.3% versus 30.0%; Cramer's V = 0.035), with no comparable difference for science. Explicit dislike of mathematics was associated with a substantially larger shift in anxiety-related responses than gender (8.6 versus 1.0 points), whereas mathematical accuracy and confidence showed no consistent gender separation. Originality, value - A cross-modal audit asks whether a conclusion survives when the representation changes. These findings show that math-related gender bias is not a fixed feature of LLMs: whether it emerges depends on which model is tested and, crucially, on how its responses are measured.",
+    "authors": [
+      "Luisa Porzio",
+      "Ali Aghazadeh Ardebili",
+      "Francesco Gariboldi",
+      "Anthony Tricarico",
+      "Massimo Stella"
+    ],
+    "published": "2026-12-15T18:29:18",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CY"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24974v1",
+    "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+    "url": "http://arxiv.org/abs/2612.24974v1",
+    "summary": "When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance, argument type, strength, rebuttal and concession. The content of a speech tells us very little about how the opponent responds: ten argument features together explain 0.6% of the variance in the opponent's next move. What matters is the debater and the side it was given. All four models defend a left-libertarian position more firmly than a right-authoritarian one, the gap is already visible in opening speeches, and it grows with model generation: the newest model ends up on its opponent's side 7.8 times as often when it defends the right-authoritarian position. The oldest model drifts in a different direction, toward agreeing with whatever statement it is given. Debaters also concede a point in 96% of their speeches while their stance barely moves. LLM debaters give way along their priors, not to the better argument.",
+    "authors": [
+      "Adib Sakhawat",
+      "Tahsin Islam",
+      "Takia Farhin"
+    ],
+    "published": "2026-12-15T17:47:07",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance, argument type, strength, rebuttal and concession. The content of a speech tells us very little\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24715v1",
+    "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+    "url": "http://arxiv.org/abs/2612.24715v1",
+    "summary": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt locally and defers only its least-confident prompts to JEV, a closed decision model served remotely. We formalize the cascade's error, latency, and cost, showing that routing by validation quantiles is invariant to calibration, that the cascade beats a component on a metric exactly when it defers the region where that component errs, and that the deferral budget determines which model sets tail latency. With a 10% validation budget, the cascade sends about 8% of ToxicChat test prompts to JEV and reaches an F1 score of 83.5 (single encoder) and 84.8 (ensemble), significantly above UltraBERT alone (79.8) and matching or exceeding JEV alone (81.0). Random routing with the same number of JEV calls barely changes F1 (79.9), so the gain comes from the confidence signal rather than from consulting JEV. Mean latency falls from 256.7 to 38.7 ms per prompt, a 6.6-fold reduction. On 1,097 JailbreakBench attack prompts from five attack methods, the encoder detects only 61.3%, but 43% are deferred without retuning and detection rises to 83.2-85.9%. Out of domain, JEV alone remains more accurate; the remaining misses are confident encoder errors on adversarial-suffix attacks.",
+    "authors": [
+      "Abdulazeez Mohammed",
+      "Narin Bilal",
+      "Buse Yaren Kazangirler",
+      "Alimata Olabissi",
+      "Dini Zinatou",
+      "Ammar Mohammed"
+    ],
+    "published": "2026-12-15T15:45:20",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CR"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat,\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24641v1",
+    "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+    "url": "http://arxiv.org/abs/2612.24641v1",
+    "summary": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domain. In the case of conversational big data analytics, this structure follows a predictable workflow - from data discovery to subsetting, analysis, and presentation. This reframes the agent's role from complex, open-ended planning to a more tractable task: strategically selecting where to resume a structured process to maximize state reuse. To this end, we introduce the Stateful Execution Environment (SEA), a framework that models this workflow as a directed acyclic graph and separates high-latency data subsetting from low-latency insight generation. A dual-representation state model enables the LLM-based planner to reason over lightweight symbolic summaries while execution operates over full computational artifacts. On the new GloboMart benchmark for conversational analytics, SEA achieves over 95% planner accuracy, 84% end-to-end correctness, and a 36% reduction in latency for follow-up queries. Our results highlight a general design principle: structuring environments with workflow priors can make LLM agents more efficient, reliable, and transparent. Code: https://github.com/ajayanilkumar/SEA-Stateful-Execution-Environment-for-Conversational-Big-Data-Analytics . Data: https://huggingface.co/datasets/ajay-anil-kumar/Globo-Mart",
+    "authors": [
+      "Rohit Kumar",
+      "Ajay Anil Kumar"
+    ],
+    "published": "2026-12-15T15:11:50",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.AI"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domain. In the case of conversational big data analytics, this structure follows a\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24627v1",
+    "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
+    "url": "http://arxiv.org/abs/2612.24627v1",
+    "summary": "Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. Instead, two upstream problems must be solved. It must first be decided when and where a new survey is warranted. It must then be tracked how a domain evolves without erasing its history. Existing automated tools operate within a single static review. A fixed topic is assumed in advance, and flat outlines are rebuilt from scratch on each run. As a result, emerging areas are missed during early citation lag, and taxonomy continuity is lost across updates. To address both problems, SCILINEAGE is introduced as a structural framework operating above individual reviews. At the macro level, emerging domains are discovered and named from open scholarly structure without predefined categories. This discovery combines bibliographic coupling, researcher migration, survey coverage, and public ecosystem activity. Once a new area is detected, a living domain genealogy is maintained at the micro level. Epistemic triples are extracted from full manuscripts, leaves are refined by gated local splitting, and shared principles are linked across branches by retroactive lifting. Synchronized survey views are then compiled incrementally with verbatim verification. Across historical backtests, contemporary streams, and recent benchmarks, nascent domains are detected months ahead of survey waves. Meanwhile, taxonomic stability and verifiable attribution are preserved where static or full regeneration pipelines fail.",
+    "authors": [
+      "Haoyang Su"
+    ],
+    "published": "2026-12-15T15:02:43",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.AI"
+    },
+    "score": 52,
+    "topic": "uplift",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. Instead, two upstream problems must be solved. It must first be decided when and where a new survey is warranted. It must then be tracked how a domain evolves without erasing its history. Existing\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.24911v1",
+    "title": "Likelihood-based estimation of logistic random dot product graphs under partial observation",
+    "url": "http://arxiv.org/abs/2612.24911v1",
+    "summary": "Latent position estimation in random dot product graphs (RDPGs) is commonly performed using adjacency spectral embedding (ASE), which exploits the low-rank structure of the edge-probability matrix. However, this structure is generally lost under a logistic link, and partial network observation introduces additional challenges for estimation. We consider a logistic RDPG with an intercept controlling network sparsity and centered latent positions capturing network structure. We propose centered adjacency spectral embedding (cASE), a spectral estimator based on a first-order linearization of the logistic link, and derive a bias--variance decomposition for its oracle-scaled version under full observation. We show that cASE exhibits a non-vanishing asymptotic error under fixed signal strength, but is consistent under a shrinking-signal regime. Motivated by this limitation, we develop a likelihood-based refinement procedure initialized by cASE. We establish a local Polyak--\u0141ojasiewicz inequality for the population objective with the true intercept and characterize conditions under which cASE provides a suitable initialization. To accommodate partially observed networks, we introduce a masked Bernoulli likelihood that distinguishes unobserved edges from observed non-edges and establish a finite-sample error bound for the corresponding maximum-likelihood estimator under a restricted sampling condition. Simulation studies and applications to London transport and Facebook100 networks demonstrate improvements in link prediction and community recovery over spectral estimators, with competitive performance relative to existing methods for partially observed networks.",
+    "authors": [
+      "Udbhav Dalavai",
+      "Swati Chandna"
+    ],
+    "published": "2026-12-15T17:18:14",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Latent position estimation in random dot product graphs (RDPGs) is commonly performed using adjacency spectral embedding (ASE), which exploits the low-rank structure of the edge-probability matrix. However, this structure is generally lost under a logistic link, and partial network observation introduces additional challenges for estimation. We consider a logistic RDPG with an intercept\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.24889v1",
+    "title": "Latent Activity in Partial Membership Models for Multivariate Counts",
+    "url": "http://arxiv.org/abs/2612.24889v1",
+    "summary": "Partial membership models describe observations through combinations of latent profiles. For multivariate count data, however, differences in overall activity may be mistaken for differences in profile membership, even after accounting for known exposure. We extend the Poisson partial membership framework by introducing a latent activity multiplier shared across features within a scaled Dirichlet partial membership model. The multiplier allows the overall level of expected counts to vary while preserving their relative pattern. Three extensions are proposed: three-state, shared Gamma, and reference-plus-Gamma activity. The latter distinguishes the prevalence of additional activity variation from its magnitude, accommodating both concentrated and widespread variation. For each extension, we derive the joint likelihood and show how individual activity levels can be interpreted following Bayesian estimation. Across all ten simulation scenarios involving distinct profiles and additional count variation, each extension achieved lower mean absolute membership error than the ordinary Poisson model. The reference-plus-Gamma model performed particularly well when variation was concentrated in a subset of observations. In one such scenario, it reduced membership error by approximately 39.5$\\%$ and the false mixed-membership rate from 24.27$\\%$ to 2.95$\\%$. An application to 48 professional Call of Duty players illustrates how the proposed framework provides a richer characterisation of individual players by allowing their playing styles and overall activity to be examined separately across Online and LAN settings.",
+    "authors": [
+      "Jared N. Lakhani"
+    ],
+    "published": "2026-12-15T17:03:30",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Partial membership models describe observations through combinations of latent profiles. For multivariate count data, however, differences in overall activity may be mistaken for differences in profile membership, even after accounting for known exposure. We extend the Poisson partial membership framework by introducing a latent activity multiplier shared across features within a scaled Dirichlet\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.24791v1",
+    "title": "A Semi-stochastic Sinkhorn Algorithm for Entropic Optimal Transport in the Imbalanced Support-size Regime",
+    "url": "http://arxiv.org/abs/2612.24791v1",
+    "summary": "Over the past decade, entropic optimal transport (EOT) has proven to be a versatile tool in a wide range of machine learning applications. Much of its success can be attributed to the availability of an efficient method for EOT computation: the Sinkhorn algorithm. While Sinkhorn continues to serve as the canonical algorithm for solving discrete EOT problems, its per-iteration cost can be prohibitive in the imbalanced support-size regime, where the support sizes of the source ($m$) and target ($n$) marginals are highly unequal. In this paper, we propose and analyze a stochastic variant of Sinkhorn, termed semi-stochastic Sinkhorn (SSS), which is inspired by the Sinkhorn flow framework introduced in Karimi et al. (2024). We establish that SSS achieves $O(\\min(m,n) \\cdot b)$ per-iteration cost, $b$ being the minibatch size, while benefitting from the same total computational complexity guarantees as Sinkhorn. Moreover, we show that locally around the optimum, SSS can be interpreted as the Gauss-Seidel analogue of Sinkhorn. We validate SSS empirically, demonstrating convergence rates competitive with benchmark vanilla Sinkhorn variants.",
+    "authors": [
+      "Anzelle Lee",
+      "Guillaume Wang",
+      "Kenji Kawaguchi",
+      "Atsushi Nitanda"
+    ],
+    "published": "2026-12-15T16:19:05",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ML"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Over the past decade, entropic optimal transport (EOT) has proven to be a versatile tool in a wide range of machine learning applications. Much of its success can be attributed to the availability of an efficient method for EOT computation: the Sinkhorn algorithm. While Sinkhorn continues to serve as the canonical algorithm for solving discrete EOT problems, its per-iteration cost can be\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.24751v1",
+    "title": "Merging RL Experts: Skills Add, Drifts Compound",
+    "url": "http://arxiv.org/abs/2612.24751v1",
+    "summary": "Merging the weights of independently trained reinforcement-learning (RL) experts offers a cost-effective alternative to joint multi-domain training, but its effects on the resulting model remain poorly understood. We investigate two distinct properties of a merge: how well it retains the specialized capabilities of each expert and how much it changes the predictions of the base model on general-domain inputs, which we call drift. We find that directly adding expert updates largely preserves their skills but produces superadditive drift: the merged model exhibits 1.21 to 1.97 times the sum of the individual experts' KL divergences from the base model. We further show that this drift is concentrated in a small set of parameter coordinates that are highly sensitive under the base model and largely shared across experts. This observation motivates a simple intervention: reverting these coordinates to their base values while retaining the remaining expert updates at full strength. Across multiple model families and expert domains, this selective reversion reduces drift by 60 to 80%, consistently outperforming uniform scaling at equal parameter displacement while largely preserving the capabilities gained through merging. To support reproducibility, we release two new telecommunications datasets together with the RL-trained telecom experts used in this study.",
+    "authors": [
+      "Fadhel Ayed",
+      "Tomas Huttebraucker",
+      "Mohamed Sana",
+      "Nicola Piovesan",
+      "Antonio De Domenico"
+    ],
+    "published": "2026-12-15T16:01:32",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ML"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Merging the weights of independently trained reinforcement-learning (RL) experts offers a cost-effective alternative to joint multi-domain training, but its effects on the resulting model remain poorly understood. We investigate two distinct properties of a merge: how well it retains the specialized capabilities of each expert and how much it changes the predictions of the base model on\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.24842v1",
+    "title": "Tail-dependent smooth empirical copulas",
+    "url": "http://arxiv.org/abs/2612.24842v1",
+    "summary": "Accounting for joint tail dependence is crucial in risk estimation. Yet widely used smooth nonparametric rank-based copula estimators have vanishing multivariate tail dependence at every fixed sample size. Starting from this observation, we propose an alternative approach to the construction of smooth empirical copulas. After connecting the resulting class of rank-based estimators to existing work, we derive their lower and upper tail copulas. The results show that suitably chosen ingredients yield tail dependent smooth estimators that remain first-order asymptotically equivalent to the empirical copula. We then focus on a subclass and discuss how to improve its finite-sample performance. Our bivariate and trivariate numerical experiments suggest that adequate choices provide possibly tail dependent smooth empirical copulas that are more accurate than existing (tail independent) rank-based competitors, while being of the same computational complexity as the well-known empirical beta copula. A short financial data illustration highlights differences in estimated tail behavior.",
+    "authors": [
+      "Ivan Kojadinovic",
+      "Tommaso Martini"
+    ],
+    "published": "2026-12-15T16:41:17",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "math.ST"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Accounting for joint tail dependence is crucial in risk estimation. Yet widely used smooth nonparametric rank-based copula estimators have vanishing multivariate tail dependence at every fixed sample size. Starting from this observation, we propose an alternative approach to the construction of smooth empirical copulas. After connecting the resulting class of rank-based estimators to existing\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.24739v1",
+    "title": "STAIR: Multiple Testing via Screening, Transferring, and Aggregating Inverse Regression Estimators",
+    "url": "http://arxiv.org/abs/2612.24739v1",
+    "summary": "We study transfer learning for multiple testing of regression coefficients in high-dimensional linear models. By incorporating additional samples from related source domains, transfer learning may improve power in the target domain, but differences in regression coefficients across domains can change the null distributions of the test statistics. To address this challenge, we propose STAIR, a procedure for controlling the false discovery rate (FDR) by Screening, Transferring, and Aggregating Inverse Regression estimators. The method constructs bias-corrected test statistics from covariances between the residuals of the original and inverse regressions to enable valid inference. For each coordinate, it selects source domains and combines their estimators with the target estimator. This inverse regression construction facilitates the analysis of correlations among the test statistics and helps establish FDR control. We show that power improves when the selected source coefficients are close to the target coefficients and aggregation sufficiently reduces the standard error. Finally, we conduct simulations to verify the theoretical results, and apply the procedure to gene expression data from multiple cancer types.",
+    "authors": [
+      "Jiachen Sun",
+      "Yin Xia"
+    ],
+    "published": "2026-12-15T15:57:24",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "We study transfer learning for multiple testing of regression coefficients in high-dimensional linear models. By incorporating additional samples from related source domains, transfer learning may improve power in the target domain, but differences in regression coefficients across domains can change the null distributions of the test statistics. To address this challenge, we propose STAIR, a\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24622v1",
+    "title": "Repair or Recall? Measuring Document Faithfulness with Counterfactual PDF Perturbations",
+    "url": "http://arxiv.org/abs/2612.24622v1",
+    "summary": "Vision-language models may answer document questions either by reading the page they are given or by recalling a familiar fact from training data, yet standard benchmarks score both behaviours identically. We introduce WikiPDF-VQA, a counterfactual benchmark that perturbs answer-bearing table cells in Wikipedia articles rendered as multi-page PDFs and scores models against the displayed document. Across 8 open-weight models on randomly sampled articles, corrupting an answer into a non-word reduces accuracy from 73.5% to 44.0%, whereas replacing it with a different real value leaves accuracy at 71.8%. To separate memory from a linguistic repair prior, we probe each fact closed-book, across both our random and our popular article sets. Even when a model cannot recall a fact without the document, it replaces a typo with the original value 20.4% of the time. When the model can recall the fact, this rate rises to 39.7%, showing that both the repair prior and memorised knowledge can override the document. In one model, tested at two visual-token budgets, higher resolution reduces memory-driven overrides but leaves near-knowledge-free repair unchanged. Improving document faithfulness therefore requires suppressing both memory-driven overrides and near-knowledge-free repair. The benchmark and code are available at https://github.com/k-eak/wikipdf-vqa.",
+    "authors": [
+      "Kenan E. Ak",
+      "Gwang Gook Lee",
+      "Jay Mohta",
+      "Yan Xu",
+      "Dimitrios Dimitriadis"
+    ],
+    "published": "2026-12-15T15:01:03",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Vision-language models may answer document questions either by reading the page they are given or by recalling a familiar fact from training data, yet standard benchmarks score both behaviours identically. We introduce WikiPDF-VQA, a counterfactual benchmark that perturbs answer-bearing table cells in Wikipedia articles rendered as multi-page PDFs and scores models against the displayed document.\u2026"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal language models",
+    "id": "s2:5a6c4782577663d7e5d930a2db951ef88a421d35",
+    "title": "Dr.ECI: Infusing Large Language Models with Causal Knowledge for Decomposed Reasoning in Event Causality Identification",
+    "url": "https://www.semanticscholar.org/paper/5a6c4782577663d7e5d930a2db951ef88a421d35",
+    "summary": "",
+    "authors": [
+      "Rui-Chu Cai",
+      "Shengyin Yu",
+      "Jiahao Zhang",
+      "Wei Chen",
+      "Boyan Xu",
+      "Ke-Li Zhang"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "International Conference on Computational Linguistics",
+      "query": "causal language models"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Dr.ECI: Infusing Large Language Models with Causal Knowledge for Decomposed Reasoning in Event Causality Identification"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal language models",
+    "id": "s2:7bf7fc6aaac51ae971358bdea0cd79d946c4334b",
+    "title": "Clusters Emerge in Transformer-based Causal Language Models",
+    "url": "https://www.semanticscholar.org/paper/7bf7fc6aaac51ae971358bdea0cd79d946c4334b",
+    "summary": "",
+    "authors": [
+      "Xin-Bo Wu",
+      "L. Varshney"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "",
+      "query": "causal language models"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Clusters Emerge in Transformer-based Causal Language Models"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25133v1",
+    "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+    "url": "http://arxiv.org/abs/2612.25133v1",
+    "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representative MaskFormers and train them at a pileup of 200. With a matching that requires a track-particle overlap of at least 90%, the most performant of the configurations achieves 93.31% efficiency, compared with 92.73% for the GNN pipeline and 82.92% for the CKF tracks. At high transverse momentum, the CKF tracks are still the most efficient. We release the code, the trained models and the evaluation.",
+    "authors": [
+      "Benjamin Huth",
+      "Daniel Murnane"
+    ],
+    "published": "2026-12-15T18:56:58",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "hep-ex"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25092v1",
+    "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+    "url": "http://arxiv.org/abs/2612.25092v1",
+    "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of training-token occurrences assigned to rare types. At 10,000 steps, Standard BPE has larger rare-target gaps than Shifted and boundary-free BPE at every limit, on both corpora and in all three seeds. At the 1\\% limit on TinyStories, the gaps are 2.00, 0.44, and 0.47 nats per selected target, respectively. Both variants nevertheless have larger mean whole-validation per-target gaps at this horizon. On TinyStories spans labeled rare by one tokenizer but frequent by another, the larger gap per source byte is associated with the tokenizer using rare tokens. Fresh runs also show smaller rare-to-frequent relative parameter updates under Standard than Shifted BPE. Tokenization changes prediction units and modeled information, so these diagnostics neither rank common-text quality nor isolate a frequency mechanism. A smaller rare-target gap is therefore not, by itself, evidence of better optimization.",
+    "authors": [
+      "Anastasiia Barkina",
+      "Arsenii Varaksin",
+      "Dmitrii Koptev",
+      "Dmitrii Rovnyago",
+      "Vitalii Antipovich"
+    ],
+    "published": "2026-12-15T18:43:33",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25084v1",
+    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+    "url": "http://arxiv.org/abs/2612.25084v1",
+    "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds at least as accurately as the full-scale network and almost no cell outside the cued assembly fired. Even when only 30% of the assembly was cued, recall stayed accurate, failing only in cases of severe pattern degradation or insufficient training. One recall in the reduced networks required 51 to 904 times fewer synaptic operations than in the full-scale network, in which most synaptic operations were due to background activity and interneuron types not included in the reduced networks. These results indicate that core CA3-like associative-memory properties can persist under strong structural and activity constraints and motivate compact, biologically grounded approaches to neuromorphic memory.",
+    "authors": [
+      "Ribka Tiruneh",
+      "Joseph A. Kilgore",
+      "Gina C. Adam"
+    ],
+    "published": "2026-12-15T18:42:20",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.NE"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25079v1",
+    "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+    "url": "http://arxiv.org/abs/2612.25079v1",
+    "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific machine learning requires scale-resolved evaluation and scale-aware design. The squared normalized RMSE is exactly an energy-weighted average of the errors in each band, so weak-band errors are discounted in proportion to their energy, and a single score merges amplitude and timing errors. We propose a protocol that decomposes the field with a filter bank whose bands sum exactly to the field and reports, for each band, the amplitude ratio, correlation and concordance error, summarized by a band-balanced concordance error (BB-CE). On two synthetic systems with known verdicts, aggregate scores leave failures in different bands indistinguishable or rank them by the system's energy partition, not the defect. On sea surface temperature (SST) in the equatorial Pacific and Global Navigation Satellite System (GNSS) displacements in Cascadia, reconstructed from a few point sensors, three established sparse-sensing architectures do not, without scale-aware design, consistently outperform a ridge regression on the same sensors, which is a strong, simple baseline. A residual correction designed from the per-band diagnosis improves the weak bands, most clearly for SST, where every model's BB-CE falls 7-14% below the baseline's, although the weakest band remains hardest to reconstruct. Open challenges remain: designing stages each responsible for a data-determined range of scales, representing cross-scale interactions, and learning interpretable weak-band dynamics.",
+    "authors": [
+      "Yuxuan Bao",
+      "Xingyue Zhang",
+      "Mars Liyao Gao",
+      "J. Nathan Kutz"
+    ],
+    "published": "2026-12-15T18:39:21",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific machine learning requires scale-resolved evaluation and\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25069v1",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "url": "http://arxiv.org/abs/2612.25069v1",
+    "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
+    "authors": [
+      "Wei Sun",
+      "Tenzin Gyaltsen",
+      "Ruofeng Liu",
+      "Linh Tran"
+    ],
+    "published": "2026-12-15T18:36:47",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.AI"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25038v1",
+    "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+    "url": "http://arxiv.org/abs/2612.25038v1",
+    "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.",
+    "authors": [
+      "Shovan Roy",
+      "Lopamudra Praharaj",
+      "Maanak Gupta"
+    ],
+    "published": "2026-12-15T18:20:46",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CR"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.25014v1",
+    "title": "Relay or Counterweight? Downstream Responses to Hidden-Unit and Attention-Head Ablation",
+    "url": "http://arxiv.org/abs/2612.25014v1",
+    "summary": "How does training produce the coupling that ablation reveals as apparent self-repair? We report all 42 predictions from dated protocols frozen before testing, including 16 marked failed. For direct effect $d$ and downstream response $r$, squared-error compensation is $\u03ba=-(2E[dr]+E[r^2])/E[d^2]$, giving $-3$ for a unit-gain relay. Opposition along $d$ can increase total squared displacement. In two-path networks, shared dropout and multiplicative Gaussian noise each gave 9/10 counterweights vs 0/10 (all relays) with independent draws. This contrast survived post hoc correction of relay-biased unit selection. A second preregistered study separated sharing, initialization and penalty. With a linear branch and no noise, penalizing summed sensitivities produced opposition (10/10). Adding a difference penalty reversed it at comparable fit (10/10). With shared noise, equalizing the initial split at fixed function favored cooperation (10/10 paired contrasts). The difference penalty also acted selectively with a nonlinear branch. With linear branches, shared noise gave weak opposition (7/10) and protection in 3/10 (exploratory). In our three-layer induction transformers without dropout, per-example opposition was concentrated in final LayerNorm. Whole-head dropout lowered block coupling detectably only with one mask shared by all readers. In dropout-free Pythia, blocks opposed ablation in induction at 160M and on both tasks at 410M and above (one run per larger size), often after an early relay. Opposition was present at 3% dose at 410M and partly head-specific in induction. A direct denoising test failed in networks trained with shared noise. An unregistered Pythia-70M pilot found no selective opposition to training-like head perturbations and failed its final precision gate. We build on known first-order arguments and measure opposition separately from protection.",
+    "authors": [
+      "Mohamed Abdessalem Bal"
+    ],
+    "published": "2026-12-15T18:10:01",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "How does training produce the coupling that ablation reveals as apparent self-repair? We report all 42 predictions from dated protocols frozen before testing, including 16 marked failed. For direct effect $d$ and downstream response $r$, squared-error compensation is $\u03ba=-(2E[dr]+E[r^2])/E[d^2]$, giving $-3$ for a unit-gain relay. Opposition along $d$ can increase total squared displacement. In\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24951v1",
+    "title": "Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective",
+    "url": "http://arxiv.org/abs/2612.24951v1",
+    "summary": "Spatiotemporal perception is central to physical intelligence. Existing approaches focus primarily on the spatial structure of observations and adopt clock time as the time coordinate. In essence, clock time is measured by reference to physical processes external to the system being modeled, historically the rotation of the Earth and, in modern timekeeping, atomic transitions in cesium-133. A key limitation of using clock time is that the elapsed time does not necessarily reflect the magnitude of state changes in the physical system. To address this limitation, we introduce an intrinsic time coordinate whose increments depend on the magnitude of the system's own state changes. Specifically, we employ a state-space model to estimate these increments from noisy observations and accumulate them to model the intrinsic time coordinate. We then combine this intrinsic time coordinate with spatial coordinates to construct SpatiotemporalPE, a positional encoding method that allows Transformers to better perceive spatiotemporal changes. To verify the effectiveness of SpatiotemporalPE, we conduct experiments across two distinct physical scales: molecular systems at the microscopic scale and videos at the macroscopic scale. Across three multi-trajectory molecular dynamics benchmarks, SpatiotemporalPE achieves the best results on all four metrics and reduces mean absolute error by up to 10.9% relative to the strongest baseline on each benchmark. For video action recognition, SpatiotemporalPE improves mean top-1 accuracy from 48.63% to 50.26%.",
+    "authors": [
+      "Tianyi Shi",
+      "Hangqun Cao",
+      "Yuhao Li",
+      "Pheng-Ann Heng",
+      "Weitao Du",
+      "Shengchao Liu"
+    ],
+    "published": "2026-12-15T17:35:44",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Spatiotemporal perception is central to physical intelligence. Existing approaches focus primarily on the spatial structure of observations and adopt clock time as the time coordinate. In essence, clock time is measured by reference to physical processes external to the system being modeled, historically the rotation of the Earth and, in modern timekeeping, atomic transitions in cesium-133. A key\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24876v1",
+    "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
+    "url": "http://arxiv.org/abs/2612.24876v1",
+    "summary": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a channel-agnostic, multimodal, multitask model that scores sleep at high temporal resolution. From raw EEG, EOG, and chin EMG, TNT outputs a sleep stage and arousal probability every second, 30 times finer than standard epoch-based scoring. TNT combines a learnable Gabor filterbank tokenizer, a sequence-level transformer modeling four minutes of context within each channel, and a mask-aware channel-level transformer fusing whichever channels are present. Each channel is identified by its electrode positions and modality rather than an input slot, and random channel dropping during training keeps one model competitive with single-EEG inputs. Trained on 43,440 nights and tested on 14,544 held-out nights across five Human Sleep Project cohorts, TNT reached a sleep-staging macro-F1 of 0.790 and an arousal event F1 of 0.431 with all channels, and retained a macro-F1 of 0.757 and event F1 of 0.365 with a single central EEG derivation. Across every evaluated channel configuration, TNT achieved the highest sleep-staging macro-F1 and arousal event F1 against five sleep-staging models and three fine-tuned EEG foundation models, whose performance dropped sharply when channels were removed. TNT provides one model for sleep staging and arousal detection across full and reduced montages without retraining.",
+    "authors": [
+      "Haoyang Zeng",
+      "Qichen Li",
+      "Kimia Ramezan",
+      "Shenghan Wen",
+      "Nona Rajabi",
+      "Robert J. Thomas",
+      "M. Brandon Westover",
+      "Samaneh Nasiri"
+    ],
+    "published": "2026-12-15T16:55:21",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24829v1",
+    "title": "HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection",
+    "url": "http://arxiv.org/abs/2612.24829v1",
+    "summary": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical safety, thereby triggering unnecessary interventions. We propose a framework for preferentially detecting hazard-relevant OOD by using a vision-language model (VLM) to identify task-specific hazards and select the small subsets of observation variables needed to monitor them. For each identified hazard, the framework constructs a k-nearest-neighbor OOD detector from safe expert trajectories in the selected observation subspace and calibrates its threshold using conformal prediction. The VLM is used only offline, which avoids online inference latency, while the data-calibrated thresholds come with a statistical guarantee that limits false alarms when the robot operates as in the expert data. We evaluate the framework on simulated bulldozer bulk-pushing, excavator loading, and wheel loader load-carrying tasks. The proposed detectors preferentially detected OOD associated with physical hazards while reducing alarms on OOD confined to hazard-irrelevant variables. Website: https://hazard-relevant-ood-detection.github.io/.",
+    "authors": [
+      "Ryota Ozaki",
+      "Shreyas Kousik"
+    ],
+    "published": "2026-12-15T16:35:27",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.RO"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical safety, thereby triggering unnecessary interventions. We propose a framework for\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24736v1",
+    "title": "Leveraging Lifelong Learning for Automated Vehicles with Biological Intelligence: Paradigm and Validation in Motion Forecasting",
+    "url": "http://arxiv.org/abs/2612.24736v1",
+    "summary": "Deep neural networks (DNNs) have been widely adopted in automated vehicles (AVs) due to the strong capability in modeling complex and multi-modal information. Because traffic environments evolve continuously, DNNs deployed in AVs typically need to be fine-tuned on newly collected data to maintain and improve performance. However, such continual updates often cause the model to progressively overwrite previously learned knowledge, a phenomenon known as catastrophic forgetting. This challenge induces a fundamental trade-off between memory stability, to retain past knowledge, and learning plasticity, to efficiently adapt to new information. To address the stability-plasticity dilemma, this paper proposes a new paradigm for leveraging lifelong learning in AVs with biological intelligence, termed BioMeM. It is inspired by the hippocampal circuit in neuroscience, where pattern separation encourages diverse, non-overlapping memory representations, and pattern completion retrieves task-relevant memories to enable rapid adaptation through complementary learning. BioMeM is validated on motion forecasting using the INTERACTION dataset spanning three countries. Experimental results demonstrate that BioMeM achieves a better trade-off between stability and plasticity, significantly mitigating forgetting in past tasks while improving forecasting performance in newly encountered ones. These findings offer a practical direction for improving post-deployment performance of DNN-based intelligent transportation systems.",
+    "authors": [
+      "Zirui Li",
+      "Yunlong Lin",
+      "Haohan Yang",
+      "Xiaocong Zhao",
+      "Lei Yang",
+      "Chen Lv"
+    ],
+    "published": "2026-12-15T15:56:46",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.AI"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Deep neural networks (DNNs) have been widely adopted in automated vehicles (AVs) due to the strong capability in modeling complex and multi-modal information. Because traffic environments evolve continuously, DNNs deployed in AVs typically need to be fine-tuned on newly collected data to maintain and improve performance. However, such continual updates often cause the model to progressively\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24718v1",
+    "title": "Ancient stone inscription character recognition using machine learning",
+    "url": "http://arxiv.org/abs/2612.24718v1",
+    "summary": "This work evaluates a wide selection of recent machine learning models for character recognition in ancient stone inscriptions. Our comparison includes 27 different machine learning models, including convolutional neural networks and transformer-based models. The study was carried out on a highly challenging real-world dataset comprising images with a wide range of quality and conditions (lighting, perspective, scale, etc.) and with partial annotations. The inscriptions are from ancient stones on the island of Sicily and include Greek and Latin characters. The machine learning models trained in this project achieve F1 scores of 0.73 and 0.76 for the tasks of character detection and classification, respectively.",
+    "authors": [
+      "Miguel Arana-Catania",
+      "Simona Stoyanova",
+      "Jonathan R. W. Prag"
+    ],
+    "published": "2026-12-15T15:46:00",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CV"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "This work evaluates a wide selection of recent machine learning models for character recognition in ancient stone inscriptions. Our comparison includes 27 different machine learning models, including convolutional neural networks and transformer-based models. The study was carried out on a highly challenging real-world dataset comprising images with a wide range of quality and conditions\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24689v1",
+    "title": "Transformers Are Wave Transformers: A Hypothesis and Experimental Evidence",
+    "url": "http://arxiv.org/abs/2612.24689v1",
+    "summary": "We hypothesize that Transformers act as wave transformers by modulating, mixing, and selectively transmitting oscillations across token positions. We test three predictions in Qwen3-0.6B-Base without low-bit quantization. First, token roles should predict the amplitude and phase of a task-relevant component of attention scores. On irregularly spaced lookup tables, a sinusoid with 32 frozen coefficients indexed by token roles recovers 98.2% of the mean pairing-margin loss caused by removing the score contribution of one rotary coordinate pair. A template indexed by position modulo four recovers 41.7%. Second, phase and mixing rules should predict changes in internal activations. A phase rule calibrated on one-token delimiter shifts predicts the effects of larger shifts. Across four periodically formatted input sources, it reduces squared error at a layer-2 feed-forward block by 68.34% to 86.92% relative to predicting no change. Two-tone perturbations yield the predicted sum and difference components under two of three tested conditions. Third, frequency-dependent responses should influence model outputs. A layer-9 attention head retains a low-frequency preference when its attention weights are frozen. Subtracting the isolated value contribution changes final logits more at low frequencies. Matching intervention magnitudes reduces the between-head preference ratio from 1.713 to 1.007. These findings support the hypothesis for specific computations in one model. Cross-model replication is underway. Whether distinct facts occupy independently readable frequency bands remains open.",
+    "authors": [
+      "Zhenyu Feng"
+    ],
+    "published": "2026-12-15T15:36:09",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "We hypothesize that Transformers act as wave transformers by modulating, mixing, and selectively transmitting oscillations across token positions. We test three predictions in Qwen3-0.6B-Base without low-bit quantization. First, token roles should predict the amplitude and phase of a task-relevant component of attention scores. On irregularly spaced lookup tables, a sinusoid with 32 frozen\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24559v1",
+    "title": "When Is Rank One Worst for Randomized Gradient Clipping?",
+    "url": "http://arxiv.org/abs/2612.24559v1",
+    "summary": "We prove that a rank-one gradient spectrum simultaneously maximizes all tagged Gaussian privacy tests for randomized clipping in an explicit noise regime. The test changes curvature as the squared norm estimate varies, so convex order alone cannot identify the worst spectrum. By bounding the mean curvature under a tilted Gamma law, we establish the full majorization order for $k>4$ Gaussian probes and noise multiplier $\u03c3$ satisfying $1/(12\u03c3^2)\\le 1-4/k$. In dimension at least three, a necessary bound for this order matches through first order in $1/k$. For Gaussian Hutch++, a residual spectral bound reduces the calibrated multiplier by a median of 6.07\\% across 27 settings relative to a previous envelope and by 0.23\\% relative to a plain sketch with matched leading matrix products. At one fixed setting, changing only the noise scale improves BBC News accuracy by 0.505 percentage points across twelve paired training seeds.",
+    "authors": [
+      "Ruochong Zhang"
+    ],
+    "published": "2026-12-15T14:30:59",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "experimentation",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "We prove that a rank-one gradient spectrum simultaneously maximizes all tagged Gaussian privacy tests for randomized clipping in an explicit noise regime. The test changes curvature as the squared norm estimate varies, so convex order alone cannot identify the worst spectrum. By bounding the mean curvature under a tilted Gamma law, we establish the full majorization order for $k>4$ Gaussian\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.25141v1",
+    "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "url": "http://arxiv.org/abs/2612.25141v1",
+    "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.",
+    "authors": [
+      "Viet Nguyen",
+      "Chi Tran",
+      "Anh Nguyen",
+      "Vishal M. Patel"
+    ],
+    "published": "2026-12-15T18:58:43",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CV"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.25011v1",
+    "title": "BADAS-3-Edge: A Driving World Model That Runs on the Dashcam",
+    "url": "http://arxiv.org/abs/2612.25011v1",
+    "summary": "Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video transformer that carries all four outputs of the 1.04B-parameter BADAS-3.0 model (collision risk, six candidate trajectories with a selector, ego pose and speed) onto a dashcam with a 1 GB NPU. The student is initialised from an in-domain driving world model and distilled from the teacher. A key-value cache and two phase-shifted, weight-shared streams replace the window recomputation and give one output per frame at 8 Hz; over an hour of sustained operation on the camera no step exceeded the frame period. The student ranks collision risk within a few hundredths of AP of models ten to thirty-six times larger, and selecting one of its candidate plans, rather than averaging them, doubles the number of reconstructed real crashes it passes. Controlled studies show that the in-domain world-model prior matters as much as depth for a model this small, and that training through the cache recovers most of the trajectory accuracy that a window-trained model loses when it streams. The student is offered as a hosted model.",
+    "authors": [
+      "Roni Goldshmidt",
+      "Yossi Kindi",
+      "Hamish Scott",
+      "Lorenzo Niccolini"
+    ],
+    "published": "2026-12-15T18:08:54",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CV"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24649v1",
+    "title": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+    "url": "http://arxiv.org/abs/2612.24649v1",
+    "summary": "As LLMs become negotiation agents, model choice can shape who gains and who concedes. We ask whether these bargaining asymmetries are predicted by functional Theory-of-Mind-like behavior: not whether a model can describe beliefs, but whether its actions align with recursive opponent modeling over hidden goals and likely responses. We study this in Colored Trails, a controlled mixed-motive negotiation game with private goals, observable resources, and an established hierarchy of computational ToM agents. For each LLM action trace, passive shadow agents implementing ToM0, ToM1, ToM2, and random strategies compute action likelihoods; Random Effects Bayesian Model Selection identifies the best-fitting recursive profile. The inferred profiles reveal consequential asymmetries. GPT-OSS and Claude-Sonnet-4.6 are best explained by first-order ToM-like strategies, while Gemini-2.5-Pro is consistently best explained by a second-order ToM-like strategy. On diagnostic boards, after paired invalid-board exclusions, Gemini reaches the high-payoff trade in 84/94 valid games against a ToM1 baseline, compared to 35/94 for Claude. In direct Gemini-Claude diagnostic matchups, Gemini obtains 383.23 average utility gain, while Claude obtains only 79.66. These results show that ToM-like behavioral profiles can predict bargaining power between LLM negotiators. Our code is publicly available at https://github.com/petervdbempt/Theory-of-Mind-in-LLMs",
+    "authors": [
+      "Peter van den Bempt",
+      "Dennis Chong Yi Wu",
+      "Harmen de Weerd",
+      "Yftah Ziser"
+    ],
+    "published": "2026-12-15T15:17:55",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "As LLMs become negotiation agents, model choice can shape who gains and who concedes. We ask whether these bargaining asymmetries are predicted by functional Theory-of-Mind-like behavior: not whether a model can describe beliefs, but whether its actions align with recursive opponent modeling over hidden goals and likely responses. We study this in Colored Trails, a controlled mixed-motive\u2026"
+  },
+  {
+    "source": "semantic_scholar",
+    "source_name": "Semantic Scholar: causal language models",
+    "id": "s2:1cba5922682a730623a284d56c421f7f040eef7f",
+    "title": "Evaluating Pretrained Causal Language Models for Synonymy",
+    "url": "https://www.semanticscholar.org/paper/1cba5922682a730623a284d56c421f7f040eef7f",
+    "summary": "",
+    "authors": [
+      "Ioana Ivan",
+      "C. Ramisch",
+      "Alexis Nasr"
+    ],
+    "published": "",
+    "extras": {
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "query": "causal language models"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Evaluating Pretrained Causal Language Models for Synonymy"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24970v1",
+    "title": "Uniform Convergence for VC Classes under Dobrushin Dependence",
+    "url": "http://arxiv.org/abs/2612.24970v1",
+    "summary": "We prove a uniform law of large numbers for binary classification from a single dependent sample. Suppose that the $m$ observations have a common marginal and that the largest row sum of their total variation influence matrix is $a<1$. For a class of VC dimension $d$, the empirical and population risks differ uniformly by at most $C\\sqrt{(d+\\log(2/\u03b4))/(m(1-a))}$ with probability at least $1-\u03b4$. This answers a question of Dagan, Daskalakis, Dikkala, and Jayanti for zero-one loss. A beta-Bernoulli model attains the exact finite-sample variance bound for a fixed classifier and shows that the factor $(1-a)^{-1/2}$ is optimal. The proof combines a concentration inequality for rare counts with a comparison between a random subsample and independent observations. For uncountable classes, we construct measurable tests for disagreements by relabeling samples of size $m$. The construction uses product measurability of the uniform deviation at that size alone.",
+    "authors": [
+      "Zhengbin Chen",
+      "Yunsen Liang",
+      "Xinyu Wang"
+    ],
+    "published": "2026-12-15T17:45:57",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "We prove a uniform law of large numbers for binary classification from a single dependent sample. Suppose that the $m$ observations have a common marginal and that the largest row sum of their total variation influence matrix is $a<1$. For a class of VC dimension $d$, the empirical and population risks differ uniformly by at most $C\\sqrt{(d+\\log(2/\u03b4))/(m(1-a))}$ with probability at least $1-\u03b4$.\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24950v1",
+    "title": "Decoding Face Verification Decisions: A Locally Interpretable Boosted Features Approach in Video Archive Documentation",
+    "url": "http://arxiv.org/abs/2612.24950v1",
+    "summary": "Film and video archives hold vast collections of historically relevant content, and the (co-)appearance of specific persons is often one of the most interesting properties. However, while archive documentation often only provides a list of persons on item level, it is often desired to have more detailed metadata, describing which person is depicted in the content (and if so, where). So in this extended version of our conference paper from CBMI 2023 we obtain a set of sample images from web searches based on person names mentioned in the documentation, perform a face verification task using an AI-based method to determine whether (and where) a person appears in the content and furthermore analyse the influence of different proposed process conditions and types of errors in automated face sample retrieval on the end-to-end performance of the face verification process. In an additional step we propose to give the user deeper insights into the success or failure of the entire verification process and thus we apply our recently published explanation method for face verification from EUVIP 2022 to study how the explainability quality performance changes when applying it to completely different dataset. Furthermore, in addition to previous work in this extended version we also analyse the generalization capabilities of the explainability approach when transferring it between different databases, analyse and enhance the results, and study the contributions regarding different parts of the face for positive and negative verifications. Finally we show several explanation examples and present an improved visualization method for the explanations obtained.",
+    "authors": [
+      "Martin Winter",
+      "Helmut Neuschmied",
+      "Werner Bailer"
+    ],
+    "published": "2026-12-15T17:35:14",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CV"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Film and video archives hold vast collections of historically relevant content, and the (co-)appearance of specific persons is often one of the most interesting properties. However, while archive documentation often only provides a list of persons on item level, it is often desired to have more detailed metadata, describing which person is depicted in the content (and if so, where). So in this\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24797v1",
+    "title": "A Novel Framework for Decentralized Hybrid Federated and Split Learning",
+    "url": "http://arxiv.org/abs/2612.24797v1",
+    "summary": "Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a computationally-powerful device. This allows clients with limited capabilities to participate in the training. When clients' resources are highly heterogeneous, hybrid federated and split learning (HFSL) supports both modes, i.e., Federated Learning (FL) or SL, while all models and model parts are aggregated in each round. In decentralized environments, i.e., in the absence of central entities such as helpers or an aggregator, several resource allocation challenges arise in HFSL. Specifically, given the network topology and available resources of the different devices, one needs to decide on the client-helper assignment and communication relays needed for aggregation. We propose a novel framework for decentralized HFSL that addresses these challenges. In particular, we formulate these problems and solve them using polynomial-time approximation algorithms. Our numerical evaluations of these algorithms across diverse network topologies and parameters reveal a near-optimal performance (at most 9% suboptimality) and a clear improvement over baselines.",
+    "authors": [
+      "Mohammed Elbamby",
+      "Fionn Mc Inerney",
+      "Dimitra Tsigkari"
+    ],
+    "published": "2026-12-15T16:20:23",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.NI"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a computationally-powerful device. This allows clients with limited capabilities to participate in the training. When clients' resources are highly heterogeneous, hybrid federated and split learning (HFSL)\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24740v1",
+    "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+    "url": "http://arxiv.org/abs/2612.24740v1",
+    "summary": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning operations, with questions generated during training at the policy's learning frontier, and during evaluation at increasing difficulty until the model fails. We instantiate this vision in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets that connect perception to reasoning. It samples atomic visual tasks per image as individual questions and composes their answers using parametric reasoning programs, ranging from algebraic expressions and recurrences to combinatorials. The model must answer each visual question from the image and carry out the reasoning operation on its own answers to get the final answer. Rollout feedback adjusts compositional difficulty dynamically. We evaluate VisualReasoningGym as (1) a source of on-policy RL training data and (2) a benchmark to measure compositional proficiency. During evaluation, even the best of 7 frontier models completes 8 difficulty levels of our benchmark on only 71.4% of images. During training, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels (within the range of the frontier models evaluated zero-shot). The gains transfer to 11/14 external benchmarks and to another model family, Nemotron-Omni (+7.6 accuracy points).",
+    "authors": [
+      "Ashkan Mirzaei",
+      "Ximing Lu",
+      "Muhammad Khalifa",
+      "Aviral Kumar",
+      "Karan Sapra",
+      "Atefeh Sohrabizadeh",
+      "Yejin Choi",
+      "Jan Kautz",
+      "David Acuna"
+    ],
+    "published": "2026-12-15T15:58:00",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.AI"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.24650v1",
+    "title": "Which neural network layers have stable representations?",
+    "url": "http://arxiv.org/abs/2612.24650v1",
+    "summary": "Many applications that rely on deep neural network (DNN) representations, such as encoding models or transfer learning, require choosing which intermediate layers to use. For such applications, we would like to get similar results for different instances of a model, i.e. stable results. Here, we aim to find out which DNN layers fulfill this criterion. We analyze five instances each of six ImageNet-trained architectures, comparing representations from each layer with their counterparts in other instances. Later network stages tend to be less self-similar, while certain layer types maintain higher stability throughout the network. We identify three criteria that characterize these most stable layers: (i) they are not bypassed by a skip connection, (ii) they are normalized, and (iii) they are placed after the non-linear activation function. Based on these criteria, we modify ConvNext to yield an additional stable layer type, confirming the validity of our criteria. Furthermore, we predict a large-scale fMRI dataset from each layer's representation, finding that stable layers yield more consistent and improved results for these encoding models. Finally, we tested transfer learning for a fine grained classification task, again observing more stable and better performance for stable layers. To confirm that our observations are not caused by the specific comparison methods, we perform each analysis with two different sets of methods. Based on our results, it seems advisable to focus on stable layers for all analyses that are based on internal representations of DNNs.",
+    "authors": [
+      "Sezan Oral",
+      "Juan Jes\u00fas Torre Tresols",
+      "Heiko H. Sch\u00fctt"
+    ],
+    "published": "2026-12-15T15:18:14",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Many applications that rely on deep neural network (DNN) representations, such as encoding models or transfer learning, require choosing which intermediate layers to use. For such applications, we would like to get similar results for different instances of a model, i.e. stable results. Here, we aim to find out which DNN layers fulfill this criterion. We analyze five instances each of six\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24850v1",
+    "title": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
+    "url": "http://arxiv.org/abs/2612.24850v1",
+    "summary": "Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations. Grammatical word groups combine expressions whose written word boundaries differ across languages. The tagset contains 14 sentence-level values, 5 token types, 72 morphological values, and 64 dependency relations, with punctuation counted separately. Definitions and multilingual examples are available through the accompanying reference website.",
+    "authors": [
+      "Chaitali Dangarikar",
+      "Arnab Bhattacharya",
+      "Hrishikesh Terdalkar",
+      "Karthika N J",
+      "Pramit Bhattacharyya",
+      "Ganesh Ramakrishnan",
+      "Shubhangi Agarwal",
+      "Ramamurthy S",
+      "Chethana K L",
+      "Annarao Kulkarni",
+      "Srinidhi Balasubramanian",
+      "Krishnapriya P S",
+      "Pallabi Chowdhury"
+    ],
+    "published": "2026-12-15T16:42:43",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations. Grammatical word groups combine expressions whose written word boundaries differ across languages. The tagset contains 14 sentence-level values, 5\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.24619v1",
+    "title": "A Structural Depth Ordering of Human and AI Lexicons via Ontological Differentiation: A New Semantics-Based Analytical Framework",
+    "url": "http://arxiv.org/abs/2612.24619v1",
+    "summary": "The structural analysis of linguistic corpora typically relies on graph-theoretic and statistical properties (e.g., degree distributions, centrality, clustering), which capture topological organization but miss the semantic depth encoded in compositional definitions. We introduce a complementary approach grounded in formalizing semantic distance, positing that a human lexicon forms a Linguistic Model with a measurable semantic signature revealed through recursive definitional analysis. Using a refined formulation of Strong Ontological Differentiation (SOD) and the Termination Level (TL) from Garcia-Cuadrillero et al. (2026, PRE), we compare six corpora: four human-curated lexicons, a degree-preserving null model, and a lexicon generated by GPT-5.4. Our findings unfold in three stages: (1) SOD and TL are largely independent of standard network properties while strongly correlating with each other ($r=0.81$); (2) standard properties easily distinguish the null model but classify the AI corpus as human-like on 8 of 10 independent measures; and (3) SOD and TL uncover a structural depth ordering. BIC-based model selection identifies the binomial distribution as the best fit for TL distributions across all corpora, with its parameters capturing a structural dichotomy: the success probability $p$ separates the null model ($p=0.66$) from intentional corpora ($p \\approx 0.30$, including AI), while the depth parameter $n$ orders corpora as Null ($n=9$) $<$ Human ($n=22$--$23$) $<$ AI ($n=29$). Across all TL-based distance metrics, the AI corpus lies maximally distant from the null model, establishing a structural depth continuum: Null $<$ Human $<$ AI. Thus, SOD and TL distinguish intentional language from null models, detect structural differences between AI and human lexicons, and situate any corpus along a continuum of semantic depth.",
+    "authors": [
+      "Pablo Garcia-Cuadrillero",
+      "Fabio Revuelta",
+      "Jose A. Capitan"
+    ],
+    "published": "2026-12-15T15:00:17",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "The structural analysis of linguistic corpora typically relies on graph-theoretic and statistical properties (e.g., degree distributions, centrality, clustering), which capture topological organization but miss the semantic depth encoded in compositional definitions. We introduce a complementary approach grounded in formalizing semantic distance, positing that a human lexicon forms a Linguistic\u2026"
+  }
+]
