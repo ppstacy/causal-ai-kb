@@ -1,0 +1,1106 @@
+[
+  {
+    "source": "rss",
+    "source_name": "Booking.com Data Science",
+    "id": "rss:https://booking.ai/measuring-the-difference-in-interference-level-between-two-online-experiment-randomization-5edfbc355e3f?source=rss----4d265f07defc---4",
+    "title": "Measuring the Difference in Interference Level between Two Online Experiment Randomization\u2026",
+    "url": "https://booking.ai/measuring-the-difference-in-interference-level-between-two-online-experiment-randomization-5edfbc355e3f?source=rss----4d265f07defc---4",
+    "summary": "Measuring the Difference in Interference Level between Two Online Experiment Randomization Strategies    by:    Aurelius Zilko   ,    Edoardo Guarnerio       Maintaining a consistent user experience poses a key challenge for any platform conducting online experiments. Simple randomization units, such as using cookies, mobile devices, or accounts are prone to inconsistency when users clear their cookies, switch devices, use multiple accounts, etc. Beyond poor user experience, this creates a more fundamental statistical problem: the same user may be exposed to both control and test. This violates the Stable Unit Treatment Value Assumption (SUTVA) and introduces interference between arms, biasing estimated treatment effects.  A more complex randomization unit, such as a split by search query, has gained popularity across the industry for ranking problems or pricing, where legal concerns are raised around showing different prices for the same product to different users. This strategy, however, introduces a different path for interference: users making multiple search queries could still be exposed to both\u00a0arms.  The common, intuitive solution to tackle interference is through clustering the randomization units. This, however, comes at the cost of loss of statistical power due to effective sample size reduction and increase in variance, along with the complexity of the development and maintenance cost of the cluster modeling\u00a0itself.  At Booking.com, we take a different approach an",
+    "authors": [],
+    "published": "2026-12-17T09:24:04",
+    "extras": {},
+    "score": 65,
+    "topic": "experimentation",
+    "why_relevant": "3 keyword hits; trusted source; +15 source-type",
+    "llm_summary": "Measuring the Difference in Interference Level between Two Online Experiment Randomization Strategies    by:    Aurelius Zilko   ,    Edoardo Guarnerio       Maintaining a consistent user experience poses a key challenge for any platform conducting online experiments. Simple randomization units, such as using cookies, mobile devices, or accounts are prone to inconsistency when users clear their\u2026"
+  },
+  {
+    "source": "github_release",
+    "source_name": "py-why/EconML releases",
+    "id": "ghrel:py-why/EconML:v0.17.1",
+    "title": "py-why/EconML v0.17.1",
+    "url": "https://github.com/py-why/EconML/releases/tag/v0.17.1",
+    "summary": "This bugfix release improves the reliability of standard errors and confidence intervals in several estimators, and includes smaller fixes to model selection, summary output, and documentation.\r\n\r\n## What's Changed\r\n\r\n* **More accurate inference.** Correct standard errors and confidence intervals for CausalForestDML's doubly robust ATE and ATT estimates with multiple outcomes, DRLearner estimates using supplied outcome variances, DynamicDML estimates involving multiple periods, and OrthoForest marginal effects with a treatment featurizer. By @kbattocchi in [#1067](https://github.com/py-why/EconML/pull/1067), [#1069](https://github.com/py-why/EconML/pull/1069), and [#1077](https://github.com/py-why/EconML/pull/1077).\r\n* **More consistent model selection for multiple outcomes.** Correct score normalization so that shifting the mean of one outcome does not artificially improve a model's score. By @kbattocchi in [#1069](https://github.com/py-why/EconML/pull/1069).\r\n* **More robust population summaries.** An invalid outcome/treatment column no longer prevents confidence intervals from being computed for the remaining columns. Summaries also render correctly with statsmodels 0.15 when standard errors are unavailable or LaTeX tables have different widths. By @kbattocchi in [#1069](https://github.com/py-why/EconML/pull/1069) and [#1079](https://github.com/py-why/EconML/pull/1079).\r\n* **Avoid a Cython build regression.** Exclude Cython 3.3.0, which crashes during compilation, while al",
+    "authors": [],
+    "published": "2026-11-18T21:52:00",
+    "extras": {
+      "repo": "py-why/EconML",
+      "tag": "v0.17.1",
+      "prerelease": false
+    },
+    "score": 63,
+    "topic": "uplift",
+    "why_relevant": "2 keyword hits; +25 source-type",
+    "llm_summary": "This bugfix release improves the reliability of standard errors and confidence intervals in several estimators, and includes smaller fixes to model selection, summary output, and documentation.\r\n\r\n## What's Changed\r\n\r\n* **More accurate inference.** Correct standard errors and confidence intervals for CausalForestDML's doubly robust ATE and ATT estimates with multiple outcomes, DRLearner estimates\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.26783v1",
+    "title": "N-of-1 Surrogacy: Evaluating and Learning Surrogate Maps for Individual-level Treatment Decisions",
+    "url": "http://arxiv.org/abs/2612.26783v1",
+    "summary": "The N-of-1 study design, i.e., experimentation on a single individual, is the gold standard for fully personalized treatment decisions. In practice, however, the primary outcome of interest can be too delayed or costly to measure, and is often observed only once, making an individual's counterfactual outcomes under different treatments unavailable. Treatment decisions must therefore rely on intermediate measurements, known as surrogate outcomes. Existing surrogate frameworks establish validity with respect to population-average treatment effects. However, population-level surrogacy need not imply correct individual-level decisions. We formalize individual-level surrogacy through the regret of the treatment policy induced by a surrogate map, a function of intermediate measurements. Because individual-level regret depends on unobservable subject-level counterfactual outcomes, we propose an evaluation framework based on outcome imputation and establish identifiability of the individual-level regret under suitable assumptions. We propose an estimator that targets the individual-level regret of surrogate maps using observed data, and further discuss when and how surrogate maps can be learned from data. In controlled experiments, we validate the finite-sample behavior of our evaluation procedure and its behavior under assumption violations. Finally, we apply the framework to longitudinal data from a large-scale wearable health study, and evaluate fixed biomarkers and learned surrogate maps as individual-level surrogates for the effect of changes in physical activity on the onset of cardiometabolic disease.",
+    "authors": [
+      "Julia Kostin",
+      "Christina Heinze-Deml",
+      "Felix Schur",
+      "Guillermo Sapiro",
+      "Andrew C. Miller",
+      "Sorawit Saengkyongam"
+    ],
+    "published": "2026-12-16T15:27:01",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ML"
+    },
+    "score": 60,
+    "topic": "causal-inference",
+    "why_relevant": "3 keyword hits; trusted source; +10 source-type",
+    "llm_summary": "The N-of-1 study design, i.e., experimentation on a single individual, is the gold standard for fully personalized treatment decisions. In practice, however, the primary outcome of interest can be too delayed or costly to measure, and is often observed only once, making an individual's counterfactual outcomes under different treatments unavailable. Treatment decisions must therefore rely on\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.26949v1",
+    "title": "Robust Cross-Validation for Regression under Covariate Perturbations",
+    "url": "http://arxiv.org/abs/2612.26949v1",
+    "summary": "In sensor monitoring, cybersecurity, and artificial intelligence, covariate perturbations from measurement noise or deliberate manipulation can severely degrade regression predictions. Ordinary cross-validation evaluates models only on clean data and can select procedures whose risk deteriorates sharply under perturbation. Yet despite extensive work on robust estimation and weighted cross-validation, model selection under covariate perturbations remains largely unexplored, because perturbations alter the target risk and, in adversarial settings, entangle validation noise with worst-case evaluation. We establish a unified cross-validation framework for stochastic and adversarial perturbations. In the stochastic regime, perturbing validation covariates yields stochastic robust cross-validation (SRCV), achieving selection consistency and oracle inequalities for growing candidate families. In the adversarial regime, two direct error-law-free criteria (worst-case and endpoint-averaged validation) satisfy sharp risk bounds via a center--radius error decomposition, yet can be inconsistent. Incorporating error-law corrections yields aligned adversarial cross-validation (AACV), restoring pairwise consistency and growing-family oracle bounds. We also construct finite-sample certificates for adversarial risk differences and prove a sharp certification threshold under variance uncertainty in a two-candidate model. Nested-linear and power-plant studies illustrate robust selection, misspecification effects, and certification boundaries.",
+    "authors": [
+      "Deqi Zheng",
+      "Xiaoyang Xu",
+      "Yuhong Yang"
+    ],
+    "published": "2026-12-16T16:53:28",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ME"
+    },
+    "score": 56,
+    "topic": "uplift",
+    "why_relevant": "2 keyword hits; trusted source; +10 source-type",
+    "llm_summary": "In sensor monitoring, cybersecurity, and artificial intelligence, covariate perturbations from measurement noise or deliberate manipulation can severely degrade regression predictions. Ordinary cross-validation evaluates models only on clean data and can select procedures whose risk deteriorates sharply under perturbation. Yet despite extensive work on robust estimation and weighted\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.27110v1",
+    "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+    "url": "http://arxiv.org/abs/2612.27110v1",
+    "summary": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular framework that separates structured synthesis from free-text generation. A differentially private non-parametric Gaussian copula generates structured columns independently, while an LLM module synthesizes free text using retrieved examples that serve as few-shot context, shaping length, vocabulary, style, and content without fine-tuning on each data set or accessing sensitive records. NIFTSy supports the generation of diverse free-text column types with the use of local or hosted LLMs. Across nine data sets, NIFTSy generally achieves higher structured fidelity than the evaluated fine-tuned LLM baseline. Retrieved examples outperform random and no examples in distribution and consistency with the structured attributes. Our evaluation reveals trade-offs across metrics and substantial variation among LLM judges, highlighting the need for complementary measures and multiple judges to assess synthetic-data quality.",
+    "authors": [
+      "Gabriel D{\u00ed}az Ramos",
+      "Debshila Basu Mallick",
+      "Lorenzo Luzi",
+      "Richard G. Baraniuk"
+    ],
+    "published": "2026-12-16T18:16:10",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 56,
+    "topic": "causal-lm",
+    "why_relevant": "4 keyword hits; +10 source-type",
+    "llm_summary": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.27116v1",
+    "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+    "url": "http://arxiv.org/abs/2612.27116v1",
+    "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens under text editing, as these methods directly aggregate surviving watermark signals with noise. To address these challenges, we propose PathMark, a multi-bit watermarking framework that combines structured encoding with two-stage list decoding. During encoding, it maps overlapping groups of message bits to successive transitions along a finite-state path, enabling cross-bit signal sharing. During decoding, PathMark first exploits this structure to efficiently shortlist complete candidate messages from noisy aggregated observations, avoiding exhaustive search. It then reranks each candidate using a pair-level objective that measures how reliably adjacent token pairs support it, limiting the influence of editing noise. Theoretically, we prove that PathMark preserves the original LLM sequence distribution. Empirically, it improves the complete message recovery rate after paraphrasing by 37.20 percentage points over the strongest of 16 baselines.",
+    "authors": [
+      "Yupeng Qiu",
+      "Han Fang",
+      "Ee-Chien Chang"
+    ],
+    "published": "2026-12-16T18:20:58",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CR"
+    },
+    "score": 56,
+    "topic": "causal-lm",
+    "why_relevant": "4 keyword hits; +10 source-type",
+    "llm_summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens\u2026"
+  },
+  {
+    "source": "github_release",
+    "source_name": "microsoft/responsible-ai-toolbox releases",
+    "id": "ghrel:microsoft/responsible-ai-toolbox:v0.37.0",
+    "title": "microsoft/responsible-ai-toolbox v0.37.0 \u2014 release raiwidgets and responsibleai v0.37.0",
+    "url": "https://github.com/microsoft/responsible-ai-toolbox/releases/tag/v0.37.0",
+    "summary": "## v0.37.0\r\n\r\n- educational materials\r\n  - Add encrypted fairness-metrics example using fairlearn-fhe by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2623\r\n  - Add README for encrypted fairness-metrics notebook by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2624\r\n  - Correct co-occurrences typo in data balance README by @avalyset in https://github.com/microsoft/responsible-ai-toolbox/pull/2631\r\n  - Correct erroranalysis Python support documentation by @imatiach-msft in https://github.com/microsoft/responsible-ai-toolbox/pull/2667\r\n- new features\r\n  - Add NumPy 1.x/2.x and Pandas 2 support to erroranalysis by @imatiach-msft in https://github.com/microsoft/responsible-ai-toolbox/pull/2665\r\n- breaking changes\r\n\r\n  - Require Python 3.9 or later for responsibleai 0.37.0 and raiwidgets\r\n    0.37.0; Python 3.7 and 3.8 are no longer supported. The independently\r\n    released erroranalysis, raiutils, and rai-test-utils packages also require\r\n    Python 3.9 or later.\r\n  - Require Fairlearn `>=0.8.0,<0.9` for raiwidgets Pandas 2 reductions\r\n    compatibility; raiwidgets 0.36.0 required `fairlearn==0.7.0`.\r\n  - Support NumPy 2 while retaining broad runtime ranges for coherent older\r\n    environments. Key direct runtime constraints are below; exact tested\r\n    combinations belong in CI and image constraints, not universal package\r\n    pins. Other requirements and platform markers remain in package metadata.\r\n\r\n    | Dependency          | ",
+    "authors": [],
+    "published": "2026-11-19T22:27:52",
+    "extras": {
+      "repo": "microsoft/responsible-ai-toolbox",
+      "tag": "v0.37.0",
+      "prerelease": false
+    },
+    "score": 55,
+    "topic": "other",
+    "why_relevant": "+25 source-type",
+    "llm_summary": "## v0.37.0\r\n\r\n- educational materials\r\n  - Add encrypted fairness-metrics example using fairlearn-fhe by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2623\r\n  - Add README for encrypted fairness-metrics notebook by @BAder82t in https://github.com/microsoft/responsible-ai-toolbox/pull/2624\r\n  - Correct co-occurrences typo in data balance README by @avalyset in\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.27143v1",
+    "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+    "url": "http://arxiv.org/abs/2612.27143v1",
+    "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent assigns probability one to the existence of another directed path from $X$ to $Y$ which avoids $T$. We also show that if all finite latent projections are almost surely free of bidirected edges, the original DAG is almost surely empty. For finite systems under a random order prior, we obtain bounds on the probability that measuring additional variables removes edges from the projection. Finally, we give conditions under which, for any strictly positive joint distribution of the measured variables, the same finite DAG and the same observational distribution are compatible with positive, negative and zero causal risk differences for a binary treatment and outcome.",
+    "authors": [
+      "Mauricio Gonzalez-Soto"
+    ],
+    "published": "2026-12-16T18:31:25",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "math.ST"
+    },
+    "score": 52,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; trusted source; +10 source-type",
+    "llm_summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.26728v1",
+    "title": "An explicit multiscale metric for probability measures",
+    "url": "http://arxiv.org/abs/2612.26728v1",
+    "summary": "Transport distances can rank as nearly identical two probability measures that differ in fine-scale oscillation. We introduce a one-parameter family of metrics $d^\u03b1_{RG}$, $\u03b1\\in(0,1)$, between probability measures, that reads the discrepancy $\u03b7=\u03bc-\u03bd$ scale by scale and is given by an explicit integral formula, requiring no optimization over couplings or over test functions. On $\\mathbb{R}$ it is equivalent to the Besov $\\dot{B}^{1-\u03b1}_{1,1}$ seminorm of the cumulative potential $F_\u03b7$, the primitive of $\u03b7$ vanishing at $-\\infty$, and to the Zolotarev metric $\u03b6_\u03b1$; our contribution is the representation through the potential and what it makes computable. Small $\u03b1$ emphasizes oscillations, while as $\u03b1\\to1$ transport dominates. The H\u00f6lder upper bound $d^\u03b1_{RG}\\lesssim W_1^\u03b1$ holds for every pair of probability measures, with sharp exponent and with its constant attained on pairs of Dirac masses; the linear lower bound $W_1\\lesssim d^\u03b1_{RG}$ needs support in a set of diameter $D$, and its constant decays as $D$ grows. A dyadic discretization of the scale integral is equivalent to the continuous functional and yields a negative definite tree metric, hence positive definite kernels. In $\\mathbb{R}^d$ the metric is defined through the Riesz potential of $\u03bc-\u03bd$ and equals the average over all affine lines of the one-dimensional scale integral of that potential. Slicing therefore yields the metric itself, whereas for Wasserstein distances it yields only a surrogate. For compactly supported measures the metric is equivalent to the $\\dot{B}^{1-\u03b1}_{1,1}$ seminorm of the potential. Numerical experiments illustrate that $d^\u03b1_{RG}$ reorders families that $W_1$ ranks as nearly identical when they differ in oscillatory texture, and that the reordering persists when the transport cost is held exactly fixed.",
+    "authors": [
+      "Hugo Aimar",
+      "Luis Nowak",
+      "Diego Tomassi"
+    ],
+    "published": "2026-12-16T15:01:06",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "math.CA"
+    },
+    "score": 52,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; trusted source; +10 source-type",
+    "llm_summary": "Transport distances can rank as nearly identical two probability measures that differ in fine-scale oscillation. We introduce a one-parameter family of metrics $d^\u03b1_{RG}$, $\u03b1\\in(0,1)$, between probability measures, that reads the discrepancy $\u03b7=\u03bc-\u03bd$ scale by scale and is given by an explicit integral formula, requiring no optimization over couplings or over test functions. On $\\mathbb{R}$ it is\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.27078v1",
+    "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+    "url": "http://arxiv.org/abs/2612.27078v1",
+    "summary": "Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on where we draw the boundary between agent and environment. We therefore ask how alternative agent-environment representations can be constructed and compared. Our proposed framework uses a causal model to specify the behaviour that each representation must reproduce, including how the observable process responds to interventions. Within this framework, the modeller draws the agent-environment boundary by choosing which observable variables to treat as actions. Guided by three modelling principles--action primacy, memory-Markovianity, and causal consistency--we construct every candidate agent as a memory process that generates the selected actions. We show that, for any choice of actions, every finite acyclic reference model admits a canonical percept-action loop representation. We further establish how causal dependencies in the reference model constrain admissible memory architectures and provide an explicit construction for multi-agent models. A conditional independence result links our framework to Markov blanket accounts of individuality. As an example, we vary the choice of action variables in a model of schooling fish to obtain individual and collective descriptions of the same dynamics.",
+    "authors": [
+      "Jos\u00e9phine Pazem",
+      "Hans J. Briegel",
+      "Lukas J. Fiderer"
+    ],
+    "published": "2026-12-16T18:00:57",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "cs.AI"
+    },
+    "score": 52,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; trusted source; +10 source-type",
+    "llm_summary": "Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on where we draw the boundary between agent and environment. We therefore ask how alternative agent-environment\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.27098v1",
+    "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+    "url": "http://arxiv.org/abs/2612.27098v1",
+    "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent harness. Skydive Duo couples a 100% frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, the latent harness answers unseen spoken queries, bridges frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when a differentiable latent harness can grow and bridge specialist organs around frozen anchors.",
+    "authors": [
+      "Qize Yu",
+      "Ziteng Cui",
+      "Yue Chen",
+      "Alex You",
+      "Haojun Zhang",
+      "Duyu Chen",
+      "Jiarui Lu",
+      "Yan Qin",
+      "Wenxuan Song",
+      "Minghua He",
+      "Zetian Song",
+      "Yuran Wang",
+      "Jade Yang",
+      "Bowen Ping",
+      "Zeyu Zhu",
+      "Xianming Liu",
+      "Haoang Li",
+      "Xiaofan Li",
+      "Ping Luo",
+      "Zijian Wang",
+      "Yi Zou",
+      "Shuchang Zhou"
+    ],
+    "published": "2026-12-16T18:10:35",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CL"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26895v1",
+    "title": "Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight",
+    "url": "http://arxiv.org/abs/2612.26895v1",
+    "summary": "Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional decentralized autonomous flight. We formulate separation assurance as a constrained Markov decision process (CMDP) with soft constraints and train the policy using PPO-Lagrangian. A cross-attention network parameterizes the policy to generate heading, speed, and altitude advisories in a continuous action space. To promote generalization, training scenarios were randomized across traffic patterns, aircraft initial conditions, and conflict geometries. The learned policies were evaluated both within the training distribution and on a separate suite of 84 evaluation episodes. Across these environments, the conflict-constrained policies achieved high flight-completion rates and relatively low conflict rates. On the evaluation suite, these policies achieved lower conflict rates and lower or comparable loss-of-separation rates than the geometric Modified Voltage Potential (MVP) method. However, MVP maintained greater separation during loss-of-separation events, with shallower incursions. These results indicate that MARL can learn effective free-flight behavior, although further improvement in separation robustness is necessary before safety-critical deployment.",
+    "authors": [
+      "Arsyi Aziz",
+      "Jan Groot",
+      "Alex Zongo",
+      "Peng Wei"
+    ],
+    "published": "2026-12-16T16:25:22",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.RO"
+    },
+    "score": 52,
+    "topic": "uplift",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26706v1",
+    "title": "Filtered Gumbel Sampling: Accelerating Reproducible Token Selection in Large Language Models",
+    "url": "http://arxiv.org/abs/2612.26706v1",
+    "summary": "Replaying a language model can require the exact token it chose on each random draw. Standard Gumbel-Max sampling evaluates two nested logarithms for every token to select just one. We introduce Filtered Gumbel Sampling (FGS). One fast logarithm gives an upper bound on each candidate's score. Once a candidate's full score exceeds all remaining bounds, the winner is known. A graphics processing unit (GPU) searches small groups of tokens in parallel. If a short search cannot identify a winner, the GPU evaluates the entire group. We analyze the unrestricted search in real arithmetic with independent continuous uniform draws. For arbitrary model scores, we prove that each group with at least one eligible token requires fewer than 1.297 full evaluations in expectation. We separately check the bounds in floating-point arithmetic. On an NVIDIA H100 at batch size 128, FGS speeds up the Gumbel Substitution sampler by $1.51\\times$ and the vLLM sampling routine by $1.17\\times$. It reproduces the token and every bit of the winning score in all 16,384 Gumbel Substitution decisions per device and matches all 5,120 vLLM tokens tested. At batch size one, the original vLLM routine is slightly faster.",
+    "authors": [
+      "Pengwei Xing"
+    ],
+    "published": "2026-12-16T14:50:16",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Replaying a language model can require the exact token it chose on each random draw. Standard Gumbel-Max sampling evaluates two nested logarithms for every token to select just one. We introduce Filtered Gumbel Sampling (FGS). One fast logarithm gives an upper bound on each candidate's score. Once a candidate's full score exceeds all remaining bounds, the winner is known. A graphics processing\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.27167v1",
+    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+    "url": "http://arxiv.org/abs/2612.27167v1",
+    "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
+    "authors": [
+      "Jiaxing Wu",
+      "Wenqi Zhang",
+      "Yucheng Wang",
+      "Rui Lin",
+      "Guancheng Zhou",
+      "Junping Zhang",
+      "Min Zhang",
+      "Xipeng Qiu"
+    ],
+    "published": "2026-12-16T18:43:22",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.26899v1",
+    "title": "Fast Block Diffusion Training via Multi-Mask Context Sharing",
+    "url": "http://arxiv.org/abs/2612.26899v1",
+    "summary": "Block Diffusion Language Models generate multiple blocks of text sequentially, while tokens within each block are denoised in parallel, enabling efficient parallel decoding. However, their training suffers from low computational utilization: each sample is duplicated into a clean context and a masked copy, yet only the masked portion contributes to the training loss, resulting in merely 50% compute utilization. In this paper, we propose Multi-Mask Training (MMT), a simple yet effective training paradigm that significantly improves computational efficiency through context sharing. Our key idea is to generate K different mask patterns for the same clean text and process them together in a single forward pass via a sparse attention mechanism, where each masked segment attends to the shared clean context while remaining isolated from other segments. In pretraining, our proposed approach yields better performance under matched compute, despite being exposed to fewer unique training instances. Under a matched-step protocol, MMT maintains comparable downstream quality while improving training efficiency in AR-to-Diffusion adaptation. This reveals a compelling trade-off between data uniqueness and training efficiency in block diffusion models, demonstrating that the rich training signals from diverse mask samplings can effectively compensate for reduced exposure to unique data.",
+    "authors": [
+      "Tengyu Pan",
+      "Weilin Zhao",
+      "Yutao Sun",
+      "Yanghao Li",
+      "Jianyong Wang",
+      "Xu Han"
+    ],
+    "published": "2026-12-16T16:27:43",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 52,
+    "topic": "uplift",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Block Diffusion Language Models generate multiple blocks of text sequentially, while tokens within each block are denoised in parallel, enabling efficient parallel decoding. However, their training suffers from low computational utilization: each sample is duplicated into a clean context and a masked copy, yet only the masked portion contributes to the training loss, resulting in merely 50%\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.26870v1",
+    "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+    "url": "http://arxiv.org/abs/2612.26870v1",
+    "summary": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in the majority. Discussion lets agents read each other's solutions to reach a consensus, but agents tend to conform to the majority regardless of its correctness. Motivated by prediction markets, a human institution in which betting against a wrong majority is the most profitable action, we propose ReValue, a training-free framework in which agents bet on candidate answers. ReValue opens a market whose prices follow how often each answer appears, so that minority answers are cheap and pay the most when they are correct. Experiments on seven benchmarks with three open-weight models show that ReValue outperforms single-model and multi-agent baselines, improving over the strongest baseline by 3.7% on HLE, 6.0% on BeyondAIME, 8.6% on ARC-AGI-1, and 18.5% on ARC-AGI-2. On HLE, ReValue recovers more correct minority answers than a discussion (53.9% vs. 47.1%), and its agents overturn a correct majority less than half as often (6.4% vs. 15.4%). Finally, we show that a small amount of labeled data is enough to predict when the market beats simple voting, and choosing between the two with this prediction further improves accuracy.",
+    "authors": [
+      "Justin Chih-Yao Chen",
+      "Zaid Khan",
+      "Joykirat Singh",
+      "Runchu Tian",
+      "Hyunji Lee",
+      "Elias Stengel-Eskin",
+      "Mohit Bansal"
+    ],
+    "published": "2026-12-16T16:12:01",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in the majority. Discussion lets agents read each other's solutions to reach a consensus, but agents\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.26774v1",
+    "title": "SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques",
+    "url": "http://arxiv.org/abs/2612.26774v1",
+    "summary": "Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques (PTs), such as urgency and authority, recur across scam domains and explain how messages manipulate recipients.   We present SCAMBRIDGE, which represents a message by the PTs it deploys, each with its evidence span and intended effect, using one structure to ground both model detection and human-facing explanations. SCAMBRIDGE lets small language models learn from PT-structured reasoning traces, improving out-of-distribution detection F1 by 19.9 percentage points over vanilla fine-tuning. In a between-subjects user study with 196 participants and 5,096 message-level trials, participants receiving PT explanations improve their subsequent unaided detection accuracy from 0.794 to 0.842 ($p=0.020$). Compared with prior large language model-based scam detection, SCAMBRIDGE is 120$\\times$ smaller and 26$\\times$ faster, and is able to run locally on a smartphone, showing that one PT representation can help both machine and human scam detection in a single deployable system. SCAMBRIDGE is open-source at https://github.com/ZhiqiEliWang/scambridge .",
+    "authors": [
+      "Zhiqi Wang",
+      "Yichi Zhang",
+      "Xiaozhi Yang",
+      "Dongwon Lee",
+      "Yuchen Yang"
+    ],
+    "published": "2026-12-16T15:22:24",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CR"
+    },
+    "score": 52,
+    "topic": "causal-lm",
+    "why_relevant": "3 keyword hits; +10 source-type",
+    "llm_summary": "Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques\u2026"
+  },
+  {
+    "source": "github",
+    "source_name": "GitHub topic:causal-inference",
+    "id": "github:anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+    "title": "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark \u2014 Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
+    "url": "https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+    "summary": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
+    "authors": [],
+    "published": "2026-12-01T10:53:23Z",
+    "extras": {
+      "stars": 23,
+      "language": "Python",
+      "topic": "causal-inference"
+    },
+    "score": 50,
+    "topic": "causal-inference",
+    "why_relevant": "5 keyword hits",
+    "llm_summary": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared."
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ML",
+    "id": "arxiv:2612.26653v1",
+    "title": "Exact Learning of Time Series Graphs via Integer Programming",
+    "url": "http://arxiv.org/abs/2612.26653v1",
+    "summary": "Graphs whose nodes are the components of a multivariate time series and whose edges encode conditional Granger causality summarize the dependence structure of a dynamical system on as many nodes as there are processes, regardless of the number of lags. Such graphs are directed mixed graphs (DMGs), whose bidirected edges represent latent processes, and their conditional Granger noncausalities are characterized by $\u03bc$-separation. Existing constraint-based learning algorithms decide edges by individual tests, so a single test error can propagate. We learn the graph whose $\u03bc$-separation model agrees best with all tests of conditional Granger noncausality jointly, by an integer-programming encoding of $\u03bc$-separation that extends the min-length encoding of GLIP and certifies global optimality. A second encoding based on reachability and cutting planes solves the same problem. Additional constraints make the optimal graph the greatest element of its Markov equivalence class, so the search runs over equivalence classes. The method can be combined with any test of conditional independence, and when all tests up to a given conditioning-set size are used, the size of the integer program grows at most quadratically in their number. In experiments with corrupted oracles, simulated persistent time series and air-quality data, it is markedly more robust to missed dependences than $\u03bc$-FCI and recovers the separation model better in most simulated settings. On air-quality data, its graphs are less stable across time windows than those of $\u03bc$-FCI.",
+    "authors": [
+      "S\u00f8ren Wengel Mogensen",
+      "Lucas Kook"
+    ],
+    "published": "2026-12-16T14:29:27",
+    "extras": {
+      "category": "stat.ML",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Graphs whose nodes are the components of a multivariate time series and whose edges encode conditional Granger causality summarize the dependence structure of a dynamical system on as many nodes as there are processes, regardless of the number of lags. Such graphs are directed mixed graphs (DMGs), whose bidirected edges represent latent processes, and their conditional Granger noncausalities are\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.27059v1",
+    "title": "Spatially structured risk perception for behavioural change in metapopulation epidemic models",
+    "url": "http://arxiv.org/abs/2612.27059v1",
+    "summary": "Epidemics change the behaviour of the people and institutions they affect, and these behavioural responses feed back on transmission. A behavioural response mechanism can be characterised by its strength, by how long past information is remembered, and by where that information comes from. Epidemic models incorporating behavioural change have so far focused on estimating strength and memory from outbreak data and usually drive the behavioural response with a risk signal shared by the whole population. We develop a metapopulation model in which each subpopulation or ``patch'' has its own alarm function, which converts perceived risk of infection into a behavioural response. The perceived risk in each patch is a weighted mix of epidemic information from the patch itself and from the rest of the population. We estimate this weight together with the other epidemiological and behavioural change parameters within a Bayesian inferential framework. In simulations this weight is identified from differences in the timing of the behavioural response across patches and is estimated most precisely when the behavioural response is strong. We show that we can identify the generating model using the WAIC, and we explore the effects of ignoring and misspecifying behavioural changes and memory mechanisms. We apply our modelling framework to data from the 2001 foot-and-mouth disease epidemic in Cumbria, England, where the culling of livestock on infected farms accelerated as the epidemic grew. We show that this acceleration is best explained as a behavioural response to reports across the county with long memory, with global reports being more important than parish-level reports.",
+    "authors": [
+      "Yicheng Mao",
+      "Rob Deardon"
+    ],
+    "published": "2026-12-16T17:52:22",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Epidemics change the behaviour of the people and institutions they affect, and these behavioural responses feed back on transmission. A behavioural response mechanism can be characterised by its strength, by how long past information is remembered, and by where that information comes from. Epidemic models incorporating behavioural change have so far focused on estimating strength and memory from\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.26917v1",
+    "title": "Sample size calculation for Bayesian clinical trials borrowing historical controls",
+    "url": "http://arxiv.org/abs/2612.26917v1",
+    "summary": "Bayesian clinical trials can borrow historical control data through an informative prior in order to randomize fewer patients to the control group. When such a trial is planned, its type I error rate and power depend on the unknown true control mean, and integrating them over a design prior results in an average type I error rate and an average power. A target average power can then be used to calculate the sample size. To our knowledge, this has been done only by simulation, which carries Monte Carlo error and hides how the design choices influence the sample size. Here we obtain closed forms of the average type I error rate and average power for normal and power priors, and from them explicit sample size formulas. We consider a single criterion, a high posterior probability of a benefit, and a dual criterion, which also requires a clinically relevant effect. For normal priors, we show that the effective prior sample size can be directly used to reduce the concurrent control arm. For robust meta-analytic-predictive priors we integrate numerically and provide R functions for the best allocation of a given total of patients and the smallest trial that reaches a target average power. We illustrate the methods in a phase II trial of a treatment for Crohn's disease and additionally study how the planned trials behave when the design prior differs from the analysis prior.",
+    "authors": [
+      "Saverio Fontana",
+      "Leonhard Held"
+    ],
+    "published": "2026-12-16T16:38:49",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Bayesian clinical trials can borrow historical control data through an informative prior in order to randomize fewer patients to the control group. When such a trial is planned, its type I error rate and power depend on the unknown true control mean, and integrating them over a design prior results in an average type I error rate and an average power. A target average power can then be used to\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.26897v1",
+    "title": "Cross-validation Inference for Comparing Procedures with Similar Predictive Performance",
+    "url": "http://arxiv.org/abs/2612.26897v1",
+    "summary": "Cross-validation is routinely used to compare prediction procedures. When competing procedures have similar accuracy, as is common in clinical risk prediction and financial forecasting, it is important to quantify uncertainty in their estimated difference in prediction risk. If the two procedures make similar predictions, their shared noise cancels on common validation data, allowing interactions between training and validation fluctuations to dominate the comparison error. Gaussian intervals developed in the literature can then undercover and become invalid. For $K$-fold cross-validation, we establish a general limit theory that yields the correct scale and limiting distribution of the comparison error across smooth and nonsmooth procedures. In explicit examples, least-squares and ridge comparisons yield finer error scales and non-Gaussian limits, while Lasso comparisons with nearby penalties additionally reflect randomness in variable selection. From these limiting distributions we construct confidence intervals that are pointwise asymptotically valid under regularity conditions. In simulations where standard intervals undercover, the proposed intervals restore coverage close to the nominal level as sample size grows and, in the Lasso designs studied, reduce mean length relative to conservative combinations of individual risk intervals by factors ranging from over $200$ to over $10^5$.",
+    "authors": [
+      "Xiaoyang Xu",
+      "Deqi Zheng",
+      "Yuhong Yang"
+    ],
+    "published": "2026-12-16T16:26:34",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "math.ST"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Cross-validation is routinely used to compare prediction procedures. When competing procedures have similar accuracy, as is common in clinical risk prediction and financial forecasting, it is important to quantify uncertainty in their estimated difference in prediction risk. If the two procedures make similar predictions, their shared noise cancels on common validation data, allowing interactions\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.26819v1",
+    "title": "Bootstrap Pathologies in Clone-Censor-Weighting with Rare Events",
+    "url": "http://arxiv.org/abs/2612.26819v1",
+    "summary": "Clone-censor weighting (CCW) is widely used to estimate the effects of treatment initiation strategies involving grace periods. In these analyses, confidence intervals are usually estimated using percentiles from a nonparametric bootstrap approximation of the effect estimator's sampling distribution. We show that, when outcome events are rare, percentile bootstrap intervals for a CCW difference in cumulative incidence can be unreliable. Using a minimal synthetic example and a series of simulation analyses, we elucidate why this is the case: the handful of subjects with events may have very large weights. Excluding such subjects from a bootstrap resample, or including them more than once, leads to bootstrap distributions that exhibit skewness and multimodality. Our overall message is that, when events are rare, bootstrap interval estimates from CCW analyses should be interpreted with caution and contextualized with statistics describing the observed event counts.",
+    "authors": [
+      "Arman Oganisian"
+    ],
+    "published": "2026-12-16T15:40:05",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Clone-censor weighting (CCW) is widely used to estimate the effects of treatment initiation strategies involving grace periods. In these analyses, confidence intervals are usually estimated using percentiles from a nonparametric bootstrap approximation of the effect estimator's sampling distribution. We show that, when outcome events are rare, percentile bootstrap intervals for a CCW difference\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv stat.ME",
+    "id": "arxiv:2612.26773v1",
+    "title": "Nuclear-Norm Regularized Model Averaging for High-Dimensional Matrix Responses",
+    "url": "http://arxiv.org/abs/2612.26773v1",
+    "summary": "Matrix-valued responses arise naturally in biomedical studies, particularly in neuroimaging, where preserving the two-way structure of the outcome is often crucial for interpretation and estimation. We propose a model averaging framework for matrix-response regression that jointly accounts for model uncertainty arising from both covariate selection and tuning-parameter choice. Candidate models are constructed from different covariate subsets as well as along regularization paths under a common covariate structure, and the aggregation weights are determined by cross-validation. Under mild regularity conditions, we establish several asymptotic properties for the resulting estimator. Our theory extends model averaging to matrix-response regression and, as a special case, provides theoretical support for cross-validation-based tuning-parameter selection, whose theory remains underdeveloped. Simulations and an application to a neuroimaging study further demonstrate the effectiveness of the proposed method.",
+    "authors": [
+      "Yi Dong",
+      "Jun Liao",
+      "Alan T. K. Wan",
+      "Wei Zhao"
+    ],
+    "published": "2026-12-16T15:22:23",
+    "extras": {
+      "category": "stat.ME",
+      "primary_category": "stat.ME"
+    },
+    "score": 48,
+    "topic": "other",
+    "why_relevant": "trusted source; +10 source-type",
+    "llm_summary": "Matrix-valued responses arise naturally in biomedical studies, particularly in neuroimaging, where preserving the two-way structure of the outcome is often crucial for interpretation and estimation. We propose a model averaging framework for matrix-response regression that jointly accounts for model uncertainty arising from both covariate selection and tuning-parameter choice. Candidate models\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26960v1",
+    "title": "Generative Artificial Intelligence",
+    "url": "http://arxiv.org/abs/2612.26960v1",
+    "summary": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
+    "authors": [
+      "Rapha\u00ebl Milli\u00e8re",
+      "Cameron Buckner"
+    ],
+    "published": "2026-12-16T16:59:45",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CL"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26922v1",
+    "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+    "url": "http://arxiv.org/abs/2612.26922v1",
+    "summary": "Looped language models enable latent reasoning by repeatedly applying a shared set of parameters, yet the implications of this design for safety remain largely unexplored. In particular, it is unclear whether parameter sharing across loops gives rise to shared safety mechanisms, and how repeated computation affects their robustness. In this work, we investigate the localization, stability, and robustness of safety-related neurons in looped language models. We extend neuron-level attacks to looped architectures by constructing a shared safety template, a compact set of refusal-related neurons aggregated across loops, and use it to analyze safety at the level of neurons, layers, and loops. By targeting only 0.8% of multilayer perceptron neurons, we achieve attack success rates (ASR) up to approximately 82%. Our results show that, despite parameter sharing, safety-related neurons differ substantially across loops in most evaluated models. Furthermore, we find that later loops can recover refusal behavior following interventions in earlier loops. To circumvent this recovery, we propose a targeted first-loop attack, increasing ASR by 35.9 to 57.7 percentage points in four of the five evaluated configurations. Our findings show that parameter sharing does not imply shared safety mechanisms across loops, and that the robustness of refusal recovery depends critically on architectural design, indicating a higher stability of models with a re-read design.",
+    "authors": [
+      "Alan \u0110ur\u0111evi\u0107",
+      "Petar \u0160tika",
+      "Laura Majer",
+      "Jona te Lintelo",
+      "Pin-Yu Chen",
+      "Stjepan Picek"
+    ],
+    "published": "2026-12-16T16:41:07",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Looped language models enable latent reasoning by repeatedly applying a shared set of parameters, yet the implications of this design for safety remain largely unexplored. In particular, it is unclear whether parameter sharing across loops gives rise to shared safety mechanisms, and how repeated computation affects their robustness. In this work, we investigate the localization, stability, and\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.26970v1",
+    "title": "From Macro to Micro: Intent-Aware Micro-Assessment Generation",
+    "url": "http://arxiv.org/abs/2612.26970v1",
+    "summary": "Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem. The framework evaluates generated sets across five interpretable dimensions: intent preservation, conceptual coverage, atomicity, redundancy, and semantic drift. These signals govern targeted refinement, adaptive stopping, and best-set selection without requiring gold-standard decompositions or additional model training. Experiments on 400 university assessment questions generate 1,200 micro-assessments using Llama-3.1-70B-Instruct and embedding-based semantic evaluation. The framework accepts 79.25% of initial sets without refinement, requiring an average of 1.30 generator invocations and 9.60 documented total LLM invocations per source question. Among flagged sets, atomicity improves from 0.62 to 0.81, while semantic drift decreases from 0.46 to 0.32. Compared with matched no-feedback resampling, feedback-guided selection yields higher descriptive atomicity and lower redundancy, although the composite difference is not statistically significant (p = 0.061). Method-blind human evaluation yields an overall quality score of 4.2 out of 5, while post hoc Bloom taxonomy and proficiency annotations achieve 92% and 89% agreement with human labels, respectively. External validation on the BREAK dataset provides evidence of structural transferability. The proposed framework establishes an interpretable quality-control architecture for constrained language generation and selective decomposition refinement under weak supervision.",
+    "authors": [
+      "Aashish Pandey",
+      "Ram Dantu"
+    ],
+    "published": "2026-12-16T17:07:19",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem. The framework evaluates generated sets across five interpretable dimensions:\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.CL",
+    "id": "arxiv:2612.26885v1",
+    "title": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints",
+    "url": "http://arxiv.org/abs/2612.26885v1",
+    "summary": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an energy-based target model, a problem for which Distributional Policy Gradient (DPG) provides a principled solution: it fine-tunes the model on its own samples, reweighted via importance ratios relative to the target. DPG, however, only learns from policy samples that satisfy the constraint: when the constraint is rarely met, training receives almost no signal and policy updates are scarce, preventing the learned policy from approaching the target distribution. We propose to address this issue through a curriculum strategy. Instead of seeking to approximate the target distribution directly, we use a sequence of intermediate, easier targets interpolating between the base model and the final target, each approximated by DPG initialized with the policy learned at the previous stage. Given a verifier that scores constraint satisfaction on a continuous scale, we derive these intermediate targets adaptively from the current policy's own samples through upper quantiles, in two variants: progressively stricter thresholds on the score (DPG-Step-Threshold), and exponential tilts of the base model with increasing score moments (DPG-Step-Moment). On lexical constraints with base satisfaction rates down to $10^{-6}$, and on personalization constraints defined by a classifier, both variants avoid the collapse and the seed variance of vanilla DPG, and stay closer to the target distribution than a prompting-based approach.",
+    "authors": [
+      "Pedro Ferreira",
+      "Thibaut Thonet",
+      "Jos Rozen",
+      "Marc Dymetman"
+    ],
+    "published": "2026-12-16T16:20:31",
+    "extras": {
+      "category": "cs.CL",
+      "primary_category": "cs.CL"
+    },
+    "score": 48,
+    "topic": "causal-lm",
+    "why_relevant": "2 keyword hits; +10 source-type",
+    "llm_summary": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an energy-based target model, a problem for which Distributional Policy Gradient (DPG) provides a principled solution: it fine-tunes the model on its own samples, reweighted via importance ratios relative to the target. DPG, however, only learns from policy samples that satisfy the\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.27215v1",
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "url": "http://arxiv.org/abs/2612.27215v1",
+    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+    "authors": [
+      "Chao Liu",
+      "Ying Shen",
+      "Shaowei Liu",
+      "Julius Berner",
+      "Amirmojtaba Sabour",
+      "Liyuan Zhu",
+      "Alex Trevithick",
+      "Rafa\u0142 Karp",
+      "Enting Liu",
+      "Shalini De Mello",
+      "Ismini Lourentzou",
+      "Arash Vahdat"
+    ],
+    "published": "2026-12-16T18:58:10",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CV"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.27189v1",
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "url": "http://arxiv.org/abs/2612.27189v1",
+    "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved.",
+    "authors": [
+      "Renjitha Kulavil",
+      "Hari Prasad"
+    ],
+    "published": "2026-12-16T18:51:33",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CL"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.27053v1",
+    "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+    "url": "http://arxiv.org/abs/2612.27053v1",
+    "summary": "In the bootstrap search-and-learn setting, an algorithm must learn to solve a set of unsolved problems using a search procedure guided by learnt policies or heuristics. In this setting, Levin Tree Search (LTS) has proved effective on challenging combinatorial domains such as Rubik's Cube, Sokoban, and the Sliding Tile Puzzle (STP). We propose $\\sqrt{\\mathrm{LTS}}$ (\"root LTS\"), a best-first tree search algorithm that performs time sharing over virtual LTS instances rooted at every visited node. $\\sqrt{\\mathrm{LTS}}$ comes with the first formal guarantee of exponential speedup over LTS via implicit decomposition into 'soft' subtasks, enabled by a new learnable component, the rerooter. A simple robustness normalization ensures $\\sqrt{\\mathrm{LTS}}$ remains competitive with LTS in the worst case, and we also show that $\\sqrt{\\mathrm{LTS}}$ can be made to emulate any best-first search order within a logarithmic factor. We derive a convex surrogate loss for found solutions, to jointly learn the policy and the rerooter, parameterized with lightweight context models that run on a single CPU server without GPUs. Empirically, $\\sqrt{\\mathrm{LTS}}$ is the first algorithm to bootstrap from scratch on Rubik's Revenge (the $4{\\times}4{\\times}4$ Rubik's Cube), solving all random test cubes; it learns in one minute to solve 100% of random Rubik's Cubes from only 3,000 unsolved problems; it uses 6 times fewer expansions than any prior bootstrap method on Boxoban Hard; and it learns to solve STP $7{\\times}7$ in under one hour. We further show that $\\sqrt{\\mathrm{LTS}}$ generalizes to deep solutions from shallow training walks, and that pruning softly by dampening rerooting weights on duplicate observations enables solving all test instances of a partially observable version of Lights Out $19{\\times}19$.",
+    "authors": [
+      "Laurent Orseau",
+      "Marcus Hutter",
+      "Levi H. S. Lelis"
+    ],
+    "published": "2026-12-16T17:49:50",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.AI"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "In the bootstrap search-and-learn setting, an algorithm must learn to solve a set of unsolved problems using a search procedure guided by learnt policies or heuristics. In this setting, Levin Tree Search (LTS) has proved effective on challenging combinatorial domains such as Rubik's Cube, Sokoban, and the Sliding Tile Puzzle (STP). We propose $\\sqrt{\\mathrm{LTS}}$ (\"root LTS\"), a best-first tree\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26994v1",
+    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.26994v1",
+    "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.",
+    "authors": [
+      "Zhenglin Wan",
+      "Jiayu Chen",
+      "Weijia Mao",
+      "Pengfei Zhou",
+      "Wangbo Zhao",
+      "Fangyuan Kong",
+      "Pengfei Wan",
+      "Kun Gai",
+      "Yang You"
+    ],
+    "published": "2026-12-16T17:18:49",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable,\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26974v1",
+    "title": "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation",
+    "url": "http://arxiv.org/abs/2612.26974v1",
+    "summary": "F1 score counts every test item as an independent case. Many test sets contain near-copies or items from the training data, and these repeated items inflate the score. Padding a test set with copies of items that one model answers correctly also moves that model up the ranking. Exact deduplication removes identical copies only, and near-duplicate filters need a similarity threshold. Similarity Weighted F1 (SW-F1) gives each test item a weight that decreases with the number of similar items in the test set. An item and its near-copies thus share a single vote, and the score reports the effective number of independent cases behind it. SW-F1 was evaluated in 26 experiments on synthetic, tabular and image data, with expected outcomes recorded in advance. Under padding, it removed 53-78% of the favored model's ranking gain on ten tabular test sets and about three quarters on CIFAR-10. On test sets without repeated items, its rankings remained close to those of the traditional measures. On six test sets that partly repeat their training data, accuracy differed from accuracy on new cases by 2.5-10 points. The weighting removed 14-78% of this gap on five of the six sets. Two extensions were less successful: credit for hard items failed on independent data, and under distribution shift the score helped only for tabular covariate shift. SW-F1 is recommended next to F1 whenever a test set may contain repeated, overlapping or padded items.",
+    "authors": [
+      "Fazlourrahman Balouchzahi",
+      "Grigori Sidorov",
+      "Ildar Batyrshin"
+    ],
+    "published": "2026-12-16T17:10:22",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CL"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "F1 score counts every test item as an independent case. Many test sets contain near-copies or items from the training data, and these repeated items inflate the score. Padding a test set with copies of items that one model answers correctly also moves that model up the ranking. Exact deduplication removes identical copies only, and near-duplicate filters need a similarity threshold. Similarity\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26858v1",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "url": "http://arxiv.org/abs/2612.26858v1",
+    "summary": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can autonomously carry out CMFT attacks without being detected by monitors. To do this we extend PostTrainBench, a benchmark for measuring agent ability to post-train smaller language models, with six malicious side tasks such as inserting a backdoor. We investigate the security of two infrastructure settings where the agent has access to either: (1) model weights and GPUs for training; or (2) a fine-tuning API tool. We implement different monitoring setups in each setting, including monitors which analyse the whole transcript and monitors which see only the datasets used for training. We find that, whilst agents are able to utilise GPU-specific affordances to construct their attacks, they have limited success using these affordances to evade monitors. We recommend that frontier AI developers track agents' ability to exploit training infrastructure as capabilities improve.",
+    "authors": [
+      "Titus Buckworth",
+      "Yulia Volkova",
+      "Raja Mehta Moreno",
+      "Ayush Panda",
+      "Tyler Tracy",
+      "James Lucassen",
+      "Francis Rhys Ward"
+    ],
+    "published": "2026-12-16T16:00:57",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CR"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26809v1",
+    "title": "The Finite Convex Geometry of Text Embeddings",
+    "url": "http://arxiv.org/abs/2612.26809v1",
+    "summary": "How is linearly readable semantic information organized within embedding spaces, and which aspects are shared across models? Linear decodability alone does not characterize geometric organization, and even identical predictive behavior leaves coordinate ambiguity in learned representations. We focus on convex combinations, which commute with affine transformations and readouts while preserving mixture coefficients. This motivates geometric analysis via affine readouts within models and testing whether independently fitted models share convex structure without estimating coordinate alignment. Using archetypal analysis, we construct finite convex representations with a small set of archetypes estimated within the data's convex hull from embedding geometry alone. In multiple embedding models, this convex approximation largely preserves classification performance and relative score structure across labels. Although individual archetypes are selective for specific labels, almost all documents are represented by convex mixtures of archetypes with different predicted labels. These mixtures outperform discrete assignment to a single archetype and reflect continuous inter-label structure. In cross-model comparisons, matching independently fitted archetypes solely via mixture coefficients on shared documents reveals geometric correspondence among strongly matched pairs and shared relative readout score profiles across labels. Transferring mixture coefficients onto matched archetypes of another model predicts its relative scores, thus extending this correspondence to the document level. These results suggest that the organization of linearly readable semantic information is reflected in the finite convex geometry of text embeddings, and that this structure is partly shared across models. Finite convex representation thus offers a geometric framework for analyzing the shared semantic structure.",
+    "authors": [
+      "Ryunosuke Abe",
+      "Takatomi Kubo",
+      "Kazushi Ikeda"
+    ],
+    "published": "2026-12-16T15:33:56",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "How is linearly readable semantic information organized within embedding spaces, and which aspects are shared across models? Linear decodability alone does not characterize geometric organization, and even identical predictive behavior leaves coordinate ambiguity in learned representations. We focus on convex combinations, which commute with affine transformations and readouts while preserving\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26782v1",
+    "title": "Shape-Conditioned Autoencoder for Multiple Nakagami-m Interference Distributions",
+    "url": "http://arxiv.org/abs/2612.26782v1",
+    "summary": "In spectrum-sharing systems, interference with identical average power can exhibit different statistical properties, requiring different constellation geometries and detection rules. To avoid separate transceiver optimization for each interference condition, we propose a statistically conditioned autoencoder (AE) that jointly learns constellation shaping and nonlinear detection across multiple Nakagami-m interference distributions and multiple interference levels. Providing the shape parameter as input enables interference-dependent constellations and decision regions without retraining. The learned constellations are also evaluated using a Gaussian-phase approximate maximum-likelihood (MLG) detector to distinguish shaping from detection gains. At a signal-to-noise ratio of 30 dB, averaged across the considered configurations, the proposed AE reduces mean symbol error rate by 26% relative to the MLG-optimized benchmark.",
+    "authors": [
+      "Selma Benouadah",
+      "Mojtaba Vaezi"
+    ],
+    "published": "2026-12-16T15:26:24",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "eess.SP"
+    },
+    "score": 44,
+    "topic": "experimentation",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "In spectrum-sharing systems, interference with identical average power can exhibit different statistical properties, requiring different constellation geometries and detection rules. To avoid separate transceiver optimization for each interference condition, we propose a statistically conditioned autoencoder (AE) that jointly learns constellation shaping and nonlinear detection across multiple\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26761v1",
+    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+    "url": "http://arxiv.org/abs/2612.26761v1",
+    "summary": "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently, FL and SL are combined in hybrid SL-FL (SFL) frameworks to exploit both methods' advantages to facilitate ubiquitous intelligence in the Internet of Things (IoT), for example, smart finance. Despite its significant impact on the performance and costs of SFL, model decomposition that splits an ML model into the client-server pair has not been sufficiently studied, especially for SFL in a large-scale dynamic IoT environment. In this paper, we propose a new SFL framework HSFL with lightweight model decomposition method to offload a part of model training to the edge server. Specifically, we develop a method for estimating the training latency of HSFL and design a metric for measuring privacy leakage in HSFL, based on which we formulate model decomposition in HSFL as an optimization problem with privacy protection as a constraint. Then, we transform the formulated problem into a contextual bandit problem and design an efficient algorithm to solve it. We have conducted thorough evaluations of the proposed HSFL framework through extensive experiments on a prototype testbed and a simulation platform. The experimental results validate the superiority of HSFL over the state-of-the-art benchmarks in terms of training latency, efficiency, scalability, and privacy protection.",
+    "authors": [
+      "Ruijun Deng",
+      "Xin Du",
+      "Zhihui Lu",
+      "Qiang Duan",
+      "Shih-Chia Huang",
+      "Jie Wu"
+    ],
+    "published": "2026-12-16T15:16:38",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently, FL and SL are combined in hybrid SL-FL (SFL) frameworks to exploit both methods' advantages to facilitate ubiquitous intelligence in the Internet of Things (IoT), for example, smart finance. Despite its\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26750v1",
+    "title": "Silent Failures in Tool-Using LLM Agents",
+    "url": "http://arxiv.org/abs/2612.26750v1",
+    "summary": "Tool-using LLM agents often look reliable because their answers are fluent. I tested what they do when their search tool fails. Each of 150 HotpotQA questions was run under six conditions that differ only in what the tool returns, across eight model configurations (7,199 episodes). When the failure was visible, agents almost always stopped: only 1.2% answered after a tool error and 1.8% after an empty result. When the gold evidence was removed but the tool still returned normal-looking paragraphs (C1), they answered in 33.9% of episodes, and 78% of those answers were wrong by the primary EM/F1 label (61% by the lenient containment label). A larger model did not help: Qwen 3.5 showed no monotonic improvement from 2B to 9B. Thinking did: on Qwen 3.5 9B it cut C1 silent failures from 52.0% to 12.7%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9% of C1-C3 episodes, against 2.4% without thinking. Checking answers afterwards worked only in part. On the pre-registered set covering all six conditions, a different model caught more failures than the agent checking itself (43.4% vs. 38.5% recall, p < 0.001), and with thinking on, Qwen's self-check caught only 8.5% of its failures, against 27.7% for the cross-check. A string-matching support check passed 42.0% of C1 silent failures because the answer appeared verbatim in a returned distractor. On C1-C3 silent failures alone (exploratory), self-checking and cross-checking did not differ significantly (67.7% vs. 70.9%, p = 0.170), and combining a rule check with a cross-check caught 84.7% of them while also flagging 15.0% of correct answers.",
+    "authors": [
+      "Adnan Malkani"
+    ],
+    "published": "2026-12-16T15:13:58",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Tool-using LLM agents often look reliable because their answers are fluent. I tested what they do when their search tool fails. Each of 150 HotpotQA questions was run under six conditions that differ only in what the tool returns, across eight model configurations (7,199 episodes). When the failure was visible, agents almost always stopped: only 1.2% answered after a tool error and 1.8% after an\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26736v1",
+    "title": "Learning to forecast time series independently of the observer",
+    "url": "http://arxiv.org/abs/2612.26736v1",
+    "summary": "Complex spatiotemporal patterns in nature often settle onto attractors, leaving an imprint on many system variables. To forecast unseen patterns, current dynamical systems and machine learning models are trained on large, diverse datasets, fine-tuned or given large contexts during inference. Here we introduce observation equivariance, a novel generalisation principle for forecasting models. Observation-equivariant models are symmetric with respect to changes to the observed variables of an underlying attractor and whose predictions, in turn, transform consistently under changes to unseen variables. We implement this principle in DMDFormer, a transformer architecture that generalises dynamical mode decomposition through learning coordinate-free parameters from a single time-series observable and using a short context during inference to adapt to other nonlinearly related observables. Through extensive experiments across broad classes of synthetic and real-world systems with fixed points, limit cycles and chaotic dynamics, DMDFormer accurately forecasts zero-shot unseen system variables, measurement modalities and entirely different system instances with the same underlying dynamics. On neural recordings, it forecasts activity in unseen neurons and animals performing the same task, and a second model trained on a physiological marker or arousal state in mice forecasts widefield brain activity and brain blood oxygenation in other animals, all without retraining. These results establish attractor dynamics as a basis for training forecasting models, and observation equivariance as a principle for generalising them across observables and systems.",
+    "authors": [
+      "Divyansh Gupta",
+      "Robert L. Peach",
+      "Adam Gosztolai"
+    ],
+    "published": "2026-12-16T15:05:41",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Complex spatiotemporal patterns in nature often settle onto attractors, leaving an imprint on many system variables. To forecast unseen patterns, current dynamical systems and machine learning models are trained on large, diverse datasets, fine-tuned or given large contexts during inference. Here we introduce observation equivariance, a novel generalisation principle for forecasting models.\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26681v1",
+    "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+    "url": "http://arxiv.org/abs/2612.26681v1",
+    "summary": "Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. We build a two-stage JEPA world model whose predictor receives text events with externally provided onset timestamps on a causal timeline, affecting predictions only from each event's onset onward. At matched parameters, data, and training budget, we compare this actuation interface against one-shot cross-attention and concatenation fusion on our synthetic causal benchmark (SynthCW) and RealCW, a new semi-synthetic benchmark injecting language interventions with exact ground-truth effects into real series. Our main finding is a composition law: the advantage is small for a single event, but grows with the number of composed interventions $K$. Theory and a timing knockout (closing 36-42% of the gap) trace this to onset timing: onset-blind summaries incur error growing linearly in $K$. Adding numeric onsets to one-shot fusion suffices for ranking additive effects on RealCW, whereas our causal interface retains the lead on dynamical effects (SynthCW) and timed ranking. Across a 4x capacity increase, tested fusion controls gain no average CRPS from text while actuation preserves its gain, and supports goal-conditioned intervention selection over discrete schedules as well as energy demand-response ranking.",
+    "authors": [
+      "Gary Simethy",
+      "Daniel Ortiz-Arroyo",
+      "Petar Durdevic"
+    ],
+    "published": "2026-12-16T14:40:17",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "uplift",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. We build a two-stage JEPA world model whose predictor receives text events with externally\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26652v1",
+    "title": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization",
+    "url": "http://arxiv.org/abs/2612.26652v1",
+    "summary": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the artifact is also a function of how its calibration forward pass executes. On Llama-3.1-8B-Instruct with GPTQ W4A16 under the default PyTorch SDPA dispatch, heterogeneous-length calibration samples select cuDNN attention kernels whose outputs are not bitwise reproducible across processes. Two builds differ in 221 of 224 packed tensors; six fixed-order rebuilds span .20-.80 on 130K single-needle retrieval (A4/A5 .78 vs .20, exact McNemar p=4.18e-7), while 32-document PPL spans only 0.012 (3.527-3.539; BF16 3.409). The same divergence appears on a non-passcode 130K variable-tracking task (n=100; A4 3.56/5 vs A5 1.15/5, p=1.4e-6), while deterministic pairs produce 100/100 identical outputs. Bitwise reproducibility does not remove execution sensitivity: paired uniform-length calibrations give 4K a 48-point lead over 16K under default dispatch and a 4-point deficit under flash-only (interaction +0.52, 95% CI [0.38,0.66]), and held-out calibration streams vary fixed rules substantially. We report an assembled role-routed hybrid (RRF-GPTQ) and preliminary joint-build single-needle results in the paper; we propose a protocol treating calibration execution, backend, and calibration stream as part of the artifact recipe.",
+    "authors": [
+      "Chunyang Zhao"
+    ],
+    "published": "2026-12-16T14:29:26",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 44,
+    "topic": "causal-lm",
+    "why_relevant": "1 keyword hits; +10 source-type",
+    "llm_summary": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the artifact is also a function of how its calibration forward pass executes. On Llama-3.1-8B-Instruct with GPTQ W4A16 under the default PyTorch SDPA dispatch, heterogeneous-length calibration samples select cuDNN\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.27035v1",
+    "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+    "url": "http://arxiv.org/abs/2612.27035v1",
+    "summary": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expressed as conditional density estimation, whereby the probability distribution of the target state is inferred from short observation tracklets. A geometry-informed representation of the target state is introduced to account for the intrinsic constraints of the observation geometry, combining range and range rate with tangent-space corrections to the line-of-sight direction and its time derivative. A conditional normalizing flow is trained on observations associated with different families of periodic orbits in the Earth-Moon system. The probabilistic calibration of the learned distribution is assessed on previously unseen orbital solutions, demonstrating the capability of the model to generate statistically representative state hypotheses. Numerical experiments demonstrate that the proposed methodology provides substantially more accurate initial state estimates than a conventional admissible region approach, with this advantage being preserved following nonlinear least-squares refinement. Beyond the initialization of conventional estimation algorithms, the availability of a generative representation of the conditional state distribution enables nonlinear uncertainty propagation and offers promising perspectives for sequential orbit determination.",
+    "authors": [
+      "Walther Litteri",
+      "Massimiliano Vasile"
+    ],
+    "published": "2026-12-16T17:40:35",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expressed as conditional density estimation, whereby the probability distribution of the target state is inferred from short observation tracklets. A geometry-informed representation of the target state\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26990v1",
+    "title": "Gauge Freedom as a Numerical Design Variable",
+    "url": "http://arxiv.org/abs/2612.26990v1",
+    "summary": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fields can produce the same distribution at every instant yet give very different results after a few numerical steps. Can we exploit this freedom to improve sampling accuracy? For a contracting Gaussian in the plane, we find a rotation that raises the convergence order of the Runge-Kutta covariance approximation by one. A small correction that depends on the step size can make the covariance exact at every grid point. In a separate Gaussian flow-matching example, a perturbation along density contours chosen to minimise endpoint error reduces the squared Wasserstein distance by nearly five orders of magnitude after eight Euler steps, even though it increases the population regression loss. Both calculations use known densities and isolate how the choice of velocity field affects sampling accuracy. Code and results are available at https://github.com/crimbs/gauge-design.",
+    "authors": [
+      "Christian L. Hines"
+    ],
+    "published": "2026-12-16T17:16:52",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fields can produce the same distribution at every instant yet give very different results after a few numerical steps. Can we exploit this freedom to improve sampling accuracy? For a contracting Gaussian in the plane, we find a rotation that raises the convergence order of the\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26969v1",
+    "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+    "url": "http://arxiv.org/abs/2612.26969v1",
+    "summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone may not reveal subtle differences associated with degreening treatments, highlighting the need for reliable, non-destructive approaches. This study presents a hyperspectral imaging-based framework for distinguishing naturally and artificially degreened lemons. A customized hyperspectral imaging system was developed to acquire surface reflectance images across 23 narrow spectral bands spanning 500-720 nm. Using this system, the Hyperspectral Lemon Degreening (HLD) database was established, comprising 206,080 images from 112 lemons under natural and artificial degreening conditions. The proposed framework combines Binarized Statistical Image Features (BSIF) and Log-Gabor (LG) descriptors across all 23 spectral bands to integrate complementary textural and frequency-oriented information. The fused features are refined using Minimum Redundancy Maximum Relevance (mRMR) feature selection and classified using a deep neural network (DNN). All the experimental evaluation protocol has been clarified to include an 80:20 train-test split, with 10 fold cross-validation performed by random selection of lemons including their samples in the train-test split. The proposed method achieved an highest average classification accuracy of 97.02%. Comparisons with conventional handcrafted and deep-learning-based feature representations assess its classification performance, demonstrating the potential of the proposed framework for non-destructive differentiation between naturally and artificially degreened lemons.",
+    "authors": [
+      "Neha Naik",
+      "Narayan Vetrekar",
+      "R. S. Gad",
+      "Raghavendra Ramachandra"
+    ],
+    "published": "2026-12-16T17:06:51",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.CV"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone may not reveal subtle differences associated with degreening treatments, highlighting the need for reliable, non-destructive approaches. This study presents a\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26860v1",
+    "title": "Sharp Neural Network Approximation on Spheres: Axial Symmetry, Width, and Parameter Bounds",
+    "url": "http://arxiv.org/abs/2612.26860v1",
+    "summary": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\ge 1$. For $0<\u03b2\\le1$, the unit geodesic $\u03b2$-H\u00f6lder class consists of functions bounded in absolute value by one whose values differ by at most $r^\u03b2$ over geodesic distance $r$. For a family of perturbed dyadic--triangular activations, we prove that, at a suitable fixed depth and for any width $N$, the optimal worst-case uniform error on this class is of order $B^{-\u03b2/d}$, where $B=N^2\\ln(eNT)$. For each target and each such pair $(N,T)$, a single choice of parameters yields the same approximant throughout the activation family. This approximant also achieves the optimal error order for geodesic increments at every scale. For functions constant on each latitude about a prescribed axis, the sharp order improves to $B^{-\u03b2}$. The axial width and depth thresholds are absolute, and both comparison constants are independent of $d$ at fixed depth. If the oscillation on every latitude is at most $2\u03b7$, $0\\le\u03b7\\le1$, the sharp order for unrestricted outputs is $\\max\\{B^{-\u03b2},\\min\\{\u03b7,B^{-\u03b2/d}\\}\\}$ whenever both constructions are available.",
+    "authors": [
+      "Hengjie Chen",
+      "Qi Ye",
+      "Shijun Zhang"
+    ],
+    "published": "2026-12-16T16:02:56",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "math.NA"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\ge 1$. For $0<\u03b2\\le1$, the unit geodesic $\u03b2$-H\u00f6lder class consists of functions bounded in absolute value by one whose values differ by at most $r^\u03b2$ over geodesic distance $r$. For a family of\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26855v1",
+    "title": "Perceived vs. self-reported gender and age from voice: a study on 886k consumer app recordings",
+    "url": "http://arxiv.org/abs/2612.26855v1",
+    "summary": "A consumer voice-training app wants to tell users how their voice sounds, but at scale it has only self-reported gender and age, which describe the person rather than the voice. We study the gap between the two on 886k recordings of 170k app users. A blind perceptual gold set of 300 recordings rated by three listeners (Fleiss kappa = 0.929 for gender, Krippendorff alpha = 0.723 for age) is the reference for perceived gender. An end-to-end WavLM-Base+ model trained on self-report and calibrated with an explicit ambiguous zone reaches a gender ROC-AUC of 0.992 against self-report. The gold set is enriched with recordings on which self-report and a third-party detector disagree, so it is not a random sample. On the 226 unambiguous gold voices with a self-reported gender the model agrees with the listeners on 0.973 and self-report on 0.912 (McNemar p = 0.001); the difference comes from the enriched quota, and weighted to the population the two estimates are 0.984 and 0.974. For age in four buckets it reaches 0.590 exact and 0.955 within-one accuracy against self-report, and against the listeners it is not worse than self-report (0.429 vs. 0.382 on the 275 gold recordings with a determined age, intervals overlap). On a benchmark server with two vCPUs it processes 0.52 recordings per second; in production one serving task holds 0.33. Over three weeks in production, first in shadow mode and then live, it answered 98.7% of 59,724 recordings at a median request latency of 3.6 s. We report the data, the protocol, the failure modes and the ethical framing; data, code and model are not released.",
+    "authors": [
+      "Mikalai Karaliou"
+    ],
+    "published": "2026-12-16T15:58:06",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "eess.AS"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "A consumer voice-training app wants to tell users how their voice sounds, but at scale it has only self-reported gender and age, which describe the person rather than the voice. We study the gap between the two on 886k recordings of 170k app users. A blind perceptual gold set of 300 recordings rated by three listeners (Fleiss kappa = 0.929 for gender, Krippendorff alpha = 0.723 for age) is the\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26788v1",
+    "title": "Context-conditioned reinforcement learning for greenhouse climate control: When does conditioning on physical coefficients help?",
+    "url": "http://arxiv.org/abs/2612.26788v1",
+    "summary": "Greenhouses differ in physical coefficients that are largely constant within a season, so a controller trained for one greenhouse faces different dynamics in another. Single-glass covers, for instance, can have two to three times the heat-transfer coefficient of double-glass covers. Reinforcement learning studies that vary these coefficients treat them as parametric uncertainty and mostly resample them at every step without supplying their values to the policy. It remains unclear for which coefficients a policy gains from receiving the value as context, and whether the gain depends on how the coefficient varies. In a simulated lettuce greenhouse, we ranked its seven greenhouse coefficients with a model-based screen before training soft actor-critic policies with or without each coefficient in their observation. Conditioning gave a detectable return gain only for the two coefficients ranked highest, the cover heat-transfer coefficient and the radiative heat load. The cover coefficient was fixed within a season or resampled at every step, and evaluation used held-out weather years. With the coefficient fixed within a season, conditioning raised profit by 0.47 EUR m$^{-2}$ per season, mainly through 8% lower heating cost. With per-step resampling, conditioning made no statistically significant difference to profit. An online estimate from routine measurements kept profit statistically equivalent to that with the true value, whereas a policy receiving six hours of observations did not. For a policy that transfers between greenhouses without retraining, these simulation results suggest selecting the coefficient before training from the greenhouse model and holding it fixed within each training season.",
+    "authors": [
+      "G\u00fcrkan Soykan",
+      "\u00d6nder Babur",
+      "Qingzhi Liu",
+      "Bedir Tekinerdogan"
+    ],
+    "published": "2026-12-16T15:30:00",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Greenhouses differ in physical coefficients that are largely constant within a season, so a controller trained for one greenhouse faces different dynamics in another. Single-glass covers, for instance, can have two to three times the heat-transfer coefficient of double-glass covers. Reinforcement learning studies that vary these coefficients treat them as parametric uncertainty and mostly\u2026"
+  },
+  {
+    "source": "arxiv",
+    "source_name": "arXiv cs.LG",
+    "id": "arxiv:2612.26729v1",
+    "title": "Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA",
+    "url": "http://arxiv.org/abs/2612.26729v1",
+    "summary": "Joint-Embedding Predictive Architectures (JEPAs) learn representations by predicting one view from another in representation space, without reconstructing the input. Although their predictive objectives encourage representations to preserve information shared across views, they fail to explicitly suppress view-specific information, allowing nuisance factors to remain encoded in the learned embeddings. Applying the Information Bottleneck (IB) principle directly to the context representation is an intuitively appealing approach. However, its direct application can weaken the predictive signal by indirectly affecting the target representation through the exponential moving average (EMA) update. To address this limitation, we propose Context-IB JEPA (CIB-JEPA), a framework that applies the bottleneck to the context observation prior to the representation learning stage. We formulate a context-level IB objective and provide an information-theoretic interpretation of how context compression, combined with cross-view prediction, can encourage preservation of shared predictive information while suppressing view-specific information. Experimental results on STL-10 and Tiny-ImageNet demonstrate that CIB-JEPA improves representation quality, retains its accuracy advantage under view-specific perturbations, and learns sparse, predictive context observations.",
+    "authors": [
+      "S. Kawa Atapour",
+      "Maryam Hosseini",
+      "Arash Mohammadi"
+    ],
+    "published": "2026-12-16T15:01:40",
+    "extras": {
+      "category": "cs.LG",
+      "primary_category": "cs.LG"
+    },
+    "score": 40,
+    "topic": "other",
+    "why_relevant": "+10 source-type",
+    "llm_summary": "Joint-Embedding Predictive Architectures (JEPAs) learn representations by predicting one view from another in representation space, without reconstructing the input. Although their predictive objectives encourage representations to preserve information shared across views, they fail to explicitly suppress view-specific information, allowing nuisance factors to remain encoded in the learned\u2026"
+  },
+  {
+    "source": "github",
+    "source_name": "GitHub topic:causal-inference",
+    "id": "github:brycewang-stanford/statspai-plugin",
+    "title": "brycewang-stanford/statspai-plugin \u2014 Claude Code plugin for StatsPAI: the statspai-analysis skill and the StatsPAI MCP server for econometrics and causal inference. Synced to each StatsPAI release.",
+    "url": "https://github.com/brycewang-stanford/statspai-plugin",
+    "summary": "Claude Code plugin for StatsPAI: the statspai-analysis skill and the StatsPAI MCP server for econometrics and causal inference. Synced to each StatsPAI release.",
+    "authors": [],
+    "published": "2026-12-17T13:57:31Z",
+    "extras": {
+      "stars": 3,
+      "language": "Python",
+      "topic": "causal-inference"
+    },
+    "score": 34,
+    "topic": "causal-inference",
+    "why_relevant": "1 keyword hits",
+    "llm_summary": "Claude Code plugin for StatsPAI: the statspai-analysis skill and the StatsPAI MCP server for econometrics and causal inference. Synced to each StatsPAI release."
+  }
+]

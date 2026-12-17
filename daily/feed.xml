@@ -6,6 +6,17 @@
     <description>Top-5 daily picks from new research, engineering posts, and tools across causal inference, causal ML, causal language models, and online experimentation.</description>
     <language>en-us</language>
     <item>
+      <title>Causal AI daily picks — 2026-12-17</title>
+      <link>https://ppstacy.github.io/causal-ai-kb/daily/2026-12-17/</link>
+      <guid isPermaLink="true">https://ppstacy.github.io/causal-ai-kb/daily/2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <description>1. Measuring the Difference in Interference Level between Two Online Experiment Randomization… — Experimentation · score 65 · Booking.com Data Science
+2. py-why/EconML v0.17.1 — Uplift / HTE · score 63 · py-why/EconML releases
+3. N-of-1 Surrogacy: Evaluating and Learning Surrogate Maps for Individual-level Treatment Decisions — Causal Inference · score 60 · arXiv stat.ML · Julia Kostin, Christina Heinze-Deml, Felix Schur, Guillermo Sapiro et al. (6 authors)
+4. Robust Cross-Validation for Regression under Covariate Perturbations — Uplift / HTE · score 56 · arXiv stat.ML · Deqi Zheng, Xiaoyang Xu, Yuhong Yang
+5. NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex — Causal LMs · score 56 · arXiv cs.LG · Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi, Richard G. Baraniuk</description>
+    </item>
+    <item>
       <title>Causal AI daily picks — 2026-12-16</title>
       <link>https://ppstacy.github.io/causal-ai-kb/daily/2026-12-16/</link>
       <guid isPermaLink="true">https://ppstacy.github.io/causal-ai-kb/daily/2026-12-16/</guid>
@@ -198,17 +209,6 @@
 3. Unifying and Beyond the Theory of Pervasive Capability Degradation in LLM Post-training SFT from Feature Interference — Causal LMs · score 56 · arXiv cs.LG · Hang Chen, Jiaying Zhu, Wenya Wang
 4. The Right Source Is Not Enough: Understanding History Interference in Speech-LLM Memory — Causal LMs · score 56 · arXiv cs.CL · HongJin Song, Weiqiao Shan, Runwu Shi, Yifei Wu et al. (14 authors)
 5. Post-stratified importance sampling — Uplift / HTE · score 52 · arXiv stat.ME · Yuling Yao, Sergei Tikhonov</description>
-    </item>
-    <item>
-      <title>Causal AI daily picks — 2026-11-03</title>
-      <link>https://ppstacy.github.io/causal-ai-kb/daily/2026-11-03/</link>
-      <guid isPermaLink="true">https://ppstacy.github.io/causal-ai-kb/daily/2026-11-03/</guid>
-      <pubDate>Tue, 03 Nov 2026 13:00:00 +0000</pubDate>
-      <description>1. Studentized inference in randomized experiments when a few units dominate the outcome variation — Uplift / HTE · score 56 · arXiv stat.ME · Xinyuan Chen, Jonathan W. Kiesel, Jonathan R. Woody
-2. Causal Inference from Self-controlled Case Series — Causal Inference · score 56 · arXiv stat.ME · Gellért Perényi, Marco Piccininni, Mats J. Stensrud
-3. Data integration using propensity score weighting under missing at random — Uplift / HTE · score 56 · arXiv stat.ME · Caleb Leedy, Jae Kwang Kim
-4. IdeaTaste: Do LLMs Share the Research Taste of Human Researchers? — Causal LMs · score 56 · arXiv cs.CL · Shanshan Zhong, Chen Xu, Jingjie Ning, Zhengzhong Liu et al. (6 authors)
-5. Tilted Convexity and an Exact Offline-Online Separation — Experimentation · score 52 · arXiv stat.ML · Mohammad Pedramfar, Rajiv Khanna, Christopher John Quinn, Vaneet Aggarwal</description>
     </item>
   </channel>
 </rss>
