@@ -6,6 +6,17 @@
     <description>Top-5 daily picks from new research, engineering posts, and tools across causal inference, causal ML, causal language models, and online experimentation.</description>
     <language>en-us</language>
     <item>
+      <title>Causal AI daily picks — 2026-12-18</title>
+      <link>https://ppstacy.github.io/causal-ai-kb/daily/2026-12-18/</link>
+      <guid isPermaLink="true">https://ppstacy.github.io/causal-ai-kb/daily/2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+      <description>1. facebookincubator/GeoLift v1.0.1 — Experimentation · score 59 · facebookincubator/GeoLift releases
+2. facebookincubator/GeoLift triplewhale-geobench-v3 — Experimentation · score 59 · facebookincubator/GeoLift releases
+3. When can repeated queries dominate a single query? — Uplift / HTE · score 56 · arXiv stat.ML · Yuxuan Han, Zhongyuan Lyu, Xiaocong Xu, Zhengyuan Zhou
+4. Certified mirror randomized benchmarking without assuming exponential decay — Uplift / HTE · score 56 · arXiv stat.ME · Nicolo Colombo
+5. Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms — Causal LMs · score 56 · arXiv cs.CL · Sagar Uprety, Amit Kumar Jaiswal, Prayag Tiwari, Haiming Liu et al. (5 authors)</description>
+    </item>
+    <item>
       <title>Causal AI daily picks — 2026-12-17</title>
       <link>https://ppstacy.github.io/causal-ai-kb/daily/2026-12-17/</link>
       <guid isPermaLink="true">https://ppstacy.github.io/causal-ai-kb/daily/2026-12-17/</guid>
@@ -198,17 +209,6 @@
 3. Regression with Many Generated Controls — Causal Inference · score 52 · arXiv stat.ML · Timothy Christensen, Daniel Vebman
 4. Finite-width shift of the edge of chaos in deep neural networks — Uplift / HTE · score 52 · arXiv stat.ML · Arn Caesar
 5. A Framework for Context Enrichment and Selective Robustness in LLM Social Agents — Causal LMs · score 52 · arXiv cs.LG · Mattia Greiche, Reihaneh Rabbany, Maximilian Puelma Touzel</description>
-    </item>
-    <item>
-      <title>Causal AI daily picks — 2026-11-04</title>
-      <link>https://ppstacy.github.io/causal-ai-kb/daily/2026-11-04/</link>
-      <guid isPermaLink="true">https://ppstacy.github.io/causal-ai-kb/daily/2026-11-04/</guid>
-      <pubDate>Wed, 04 Nov 2026 13:00:00 +0000</pubDate>
-      <description>1. Estimating Treatment Effects with a Single Arm Clinical Trial and Data Summaries from an External Control Group: is it Possible? — Uplift / HTE · score 60 · arXiv stat.ME · Riddhiman Saha, Lorenzo Trippa
-2. Exact Selective Inference for Spectral Clustering via Piecewise-Constant Graph Perturbation — Uplift / HTE · score 56 · arXiv stat.ML · Naotoshi Nakamura
-3. Unifying and Beyond the Theory of Pervasive Capability Degradation in LLM Post-training SFT from Feature Interference — Causal LMs · score 56 · arXiv cs.LG · Hang Chen, Jiaying Zhu, Wenya Wang
-4. The Right Source Is Not Enough: Understanding History Interference in Speech-LLM Memory — Causal LMs · score 56 · arXiv cs.CL · HongJin Song, Weiqiao Shan, Runwu Shi, Yifei Wu et al. (14 authors)
-5. Post-stratified importance sampling — Uplift / HTE · score 52 · arXiv stat.ME · Yuling Yao, Sergei Tikhonov</description>
     </item>
   </channel>
 </rss>
